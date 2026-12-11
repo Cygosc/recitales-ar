@@ -33,8 +33,9 @@ Primera versión publicada en Google Play. Va primero a la **prueba cerrada** (p
 1. Pausá OneDrive.
 2. Android Studio → **Build → Generate Signed App Bundle or APK** → Android App Bundle → clave nueva en
    `H:\OneDrive\Diego\Claves\Recitales-AR\` (alias `upload`) → `release`.
-3. El archivo queda en `H:\AndroidBuild\RecitalesAR\app\outputs\bundle\release\app-release.aab`. Avisame y lo reviso
-   antes de subirlo.
+3. El archivo queda en `android/app/release/app-release.aab`. Avisame y lo reviso antes de subirlo.
+   ✅ Revisado el 2026-12-10: firma válida (Xibo Soluciones), versionCode 1 / 1.0, targetSdk 36, IDs reales de AdMob,
+   modo prueba apagado, con archivo de desofuscación.
 
 ## Nombre de la versión
 

@@ -88,9 +88,9 @@ Ya está puesto el mismo link de Cortes CABA (`https://cafecito.app/xibo3d`): ap
    - Inventá una contraseña para el archivo y otra para la clave (pueden ser la misma), alias `upload`, validez 25 años,
      y completá tu nombre en "First and Last Name".
    - **Next** → variante **release** → **Create**.
-5. 💡 Como la compilación va fuera de OneDrive, el AAB queda en
-   `H:\AndroidBuild\RecitalesAR\app\outputs\bundle\release\app-release.aab` (si Android Studio te ofrece
-   **locate**, abre esa carpeta).
+5. El AAB firmado queda en `H:\OneDrive\Diego\Bandas y Recitales\android\app\release\app-release.aab`
+   (como en Cortes CABA). 💡 El de `H:\AndroidBuild\RecitalesAR\...\bundle\release\` es el **sin firmar** que
+   arma `npm run release-check`: ese no se sube.
 6. 💡 **Guardá el `.jks` y sus contraseñas con copia de seguridad** (pendrive o nube). Sin ellos no podés subir
    actualizaciones. El `.gitignore` impide que el `.jks` se suba a GitHub.
 7. Avisame y reviso el AAB antes de subirlo (firma, versión, Android 16, IDs de AdMob reales y modo prueba apagado).
