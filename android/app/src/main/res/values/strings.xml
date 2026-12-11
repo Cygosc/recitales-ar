@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Recitales AR</string>
+    <string name="title_activity_main">Recitales AR</string>
+    <string name="package_name">ar.cygosc.recitalesar</string>
+    <string name="custom_url_scheme">ar.cygosc.recitalesar</string>
+    <!-- AdMob: ID de PRUEBA de Google. Reemplazar por el ID real de la app Recitales AR (con "~") antes de publicar
+         (store/guia-google-play.md, paso 1) y poner ANUNCIOS.prueba = false en www/app.js. -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+</resources>

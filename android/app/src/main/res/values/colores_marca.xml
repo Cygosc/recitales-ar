@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores de Recitales AR (iguales a los de www/styles.css) -->
+    <color name="marca_violeta">#5B2A86</color>
+    <color name="marca_magenta">#C2185B</color>
+    <color name="marca_naranja">#FF7A3D</color>
+    <color name="marca_fondo">#F7F4FA</color>
+</resources>

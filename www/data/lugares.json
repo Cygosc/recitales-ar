@@ -1,0 +1,14 @@
+{
+  "lugares": [
+    { "id": "river", "nombre": "Estadio Monumental (River Plate)", "direccion": "Av. Figueroa Alcorta 7597", "ciudad": "Ciudad de Buenos Aires", "provincia": "CABA" },
+    { "id": "movistar-arena", "nombre": "Movistar Arena", "direccion": "Humboldt 450", "ciudad": "Ciudad de Buenos Aires", "provincia": "CABA" },
+    { "id": "obras", "nombre": "Estadio Obras", "direccion": "Av. del Libertador 7395", "ciudad": "Ciudad de Buenos Aires", "provincia": "CABA" },
+    { "id": "predio-ferro", "nombre": "Predio Ferro", "direccion": "Av. Avellaneda 1240", "ciudad": "Ciudad de Buenos Aires", "provincia": "CABA" },
+    { "id": "hipodromo-san-isidro", "nombre": "Hipódromo de San Isidro", "direccion": "Av. Márquez 504", "ciudad": "San Isidro", "provincia": "Buenos Aires" },
+    { "id": "aerodromo-punilla", "nombre": "Aeródromo Santa María de Punilla", "direccion": "Ruta Nacional 38", "ciudad": "Santa María de Punilla", "provincia": "Córdoba" },
+    { "id": "quality-espacio", "nombre": "Quality Espacio", "direccion": "Av. Cruz Roja Argentina 200", "ciudad": "Córdoba", "provincia": "Córdoba" },
+    { "id": "quality-arena", "nombre": "Quality Arena", "direccion": "Av. Cruz Roja Argentina 200", "ciudad": "Córdoba", "provincia": "Córdoba" },
+    { "id": "autodromo-rosario", "nombre": "Autódromo Municipal de Rosario", "direccion": "Jorge Newbery 8498", "ciudad": "Rosario", "provincia": "Santa Fe" },
+    { "id": "la-segunda-arena", "nombre": "La Segunda Seguros Arena", "direccion": "Av. Córdoba 3475", "ciudad": "Rosario", "provincia": "Santa Fe" }
+  ]
+}

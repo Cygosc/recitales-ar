@@ -1,0 +1,68 @@
+# Mensaje para los testers de Recitales AR
+
+Para mandar por WhatsApp o correo cuando la prueba cerrada esté aprobada (paso 7 de la [guía](guia-google-play.md)).
+Antes de enviarlo, reemplazá `<LINK>` por el **link para unirse (Android)** de Play Console: pista de prueba cerrada →
+pestaña **Testers** → "Cómo pueden unirse los testers".
+
+En WhatsApp, el texto entre `*asteriscos*` se ve en negrita.
+
+---
+
+## Versión completa
+
+```
+¡Hola! 👋 Te invito a probar *Recitales AR*, una app que hice para saber quién toca en todo el país 🎸
+
+*¿Qué es?*
+Una app gratuita con los recitales y festivales de toda la Argentina: fecha, lugar y el link para comprar las entradas. Seguís a tus bandas y te avisa cuando anuncian fecha nueva.
+
+*Cómo instalarla* (es solo para Android)
+1. Abrí este link desde el celular, con el mismo Gmail que me pasaste: <LINK>
+2. Tocá *"Aceptar invitación"* (o "Convertirse en tester").
+3. Tocá *"Descargar en Google Play"* e instalala como cualquier app.
+4. ⚠️ *Dejala instalada al menos 14 días.* Google me pide 12 testers durante 14 días seguidos para poder publicarla para todos. No hace falta usarla todos los días, pero sí no desinstalarla ni salirte de la prueba.
+
+*Qué probar*
+📋 *La lista:* mirá los próximos recitales y tocá uno. Vas a ver fecha, lugar, estado de la venta y los botones para ir a la ticketera.
+📍 *Filtros:* elegí tu provincia, "Este finde" o un género (rock, pop, urbano…).
+🔎 *Buscar:* escribí tu banda. También la encuentra si toca en un festival.
+⭐ *Seguir:* en un recital tocá "Seguir" (o el nombre de un artista en la grilla de un festival). En "Mis bandas" ves todas sus fechas.
+🔔 *Avisos:* tocá "Activar avisos" y agendá un recital. Te llega un aviso el día anterior a las 20 h y unas horas antes. Si una banda que seguís anuncia una fecha nueva, te avisa al abrir la app.
+🗺️📆 *Cómo llegar y Calendario:* abren Google Maps y Google Calendar.
+📤 *Compartir:* mandale un recital a alguien por WhatsApp.
+
+*Si algo falla o falta*
+Mandame por acá:
+• una captura de pantalla 📸
+• qué estabas haciendo
+• el modelo de tu celular
+
+Me sirve muchísimo saber si *falta algún recital que conozcas* (sobre todo de tu ciudad), si una fecha o un link de entradas está mal, o si algo no se entiende.
+
+Abajo hay un banner chico de publicidad: es normal. Por favor *no lo toques a propósito*, porque Google lo puede tomar como trampa.
+
+¡Muchas gracias por ayudarme! 🙌
+```
+
+---
+
+## Versión corta (recordatorio o para grupos)
+
+```
+🎸 *Recitales AR* — app con los recitales y festivales de todo el país, con fechas, lugares y links a las entradas.
+
+Para probarla (Android):
+1. Abrí este link con tu Gmail: <LINK>
+2. Aceptá la invitación e instalala desde Google Play.
+3. Dejala instalada al menos 14 días (lo pide Google).
+
+Probá seguir a tu banda ⭐, agendar un recital 🔔 y filtrar por tu provincia 📍. Si algo falla o falta un show, mandame una captura. ¡Gracias! 🙌
+```
+
+---
+
+## Recordatorio a mitad de la prueba (día 7)
+
+```
+¡Hola! Te recuerdo que sigas con *Recitales AR* instalada una semana más 🙏 Google cuenta 14 días seguidos para dejarme publicarla. ¿Encontraste algún recital que falte o algo raro? ¡Contame! 🎸
+```

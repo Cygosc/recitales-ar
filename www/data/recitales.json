@@ -1,0 +1,438 @@
+{
+  "actualizado": "2026-12-10",
+  "recitales": [
+    {
+      "id": "airbag-2026-12-11",
+      "artista": "Airbag",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "river",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/airbag-vuelve-a-river-cuando-y-donde-comprar-las-entradas-para-su-sexto-show/",
+      "notas": "Sexto show en River, reprogramado del 31/10."
+    },
+    {
+      "id": "dillom-2026-12-12",
+      "artista": "Dillom",
+      "generos": [
+        "trap",
+        "rock"
+      ],
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "predio-ferro",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Enigma Tickets",
+          "url": "https://www.enigmatickets.com/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
+      "notas": "Primera de dos fechas en Predio Ferro."
+    },
+    {
+      "id": "maria-becerra-rosario-2026-12-12",
+      "artista": "María Becerra",
+      "titulo": "Quimera Tour",
+      "generos": [
+        "pop",
+        "urbano"
+      ],
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "autodromo-rosario",
+      "estado": "proximamente",
+      "entradas": [],
+      "fuente": "https://www.lacapital.com.ar/zoom/maria-becerra-llega-rosario-el-quimera-tour-n10278588.html",
+      "notas": ""
+    },
+    {
+      "id": "dillom-2026-12-13",
+      "artista": "Dillom",
+      "generos": [
+        "trap",
+        "rock"
+      ],
+      "inicio": "2026-12-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "predio-ferro",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Enigma Tickets",
+          "url": "https://www.enigmatickets.com/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
+      "notas": "Segunda fecha en Predio Ferro."
+    },
+    {
+      "id": "slayer-2026-12-14",
+      "artista": "Slayer + Kreator",
+      "titulo": "Reign in Blood 40 aniversario",
+      "generos": [
+        "metal"
+      ],
+      "inicio": "2026-12-14T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.ambito.com/espectaculos/slayer-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6283016",
+      "notas": "Único show en Argentina. Puertas 18 h."
+    },
+    {
+      "id": "k4os-2026-12-15",
+      "artista": "K4os",
+      "generos": [
+        "urbano"
+      ],
+      "inicio": "2026-12-15T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://indiehoy.com/agenda/k4os-en-movistar-arena/",
+      "notas": ""
+    },
+    {
+      "id": "lali-miranda-2026-12-17",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2026-12-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
+      "notas": "Fechas 17, 18 y 19/12."
+    },
+    {
+      "id": "lali-miranda-2026-12-18",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2026-12-18T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
+      "notas": "Fechas 17, 18 y 19/12."
+    },
+    {
+      "id": "saramalacara-2026-12-18",
+      "artista": "Saramalacara",
+      "generos": [
+        "urbano",
+        "pop"
+      ],
+      "inicio": "2026-12-18T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "obras",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://indiehoy.com/agenda/saramalacara-en-obras/",
+      "notas": ""
+    },
+    {
+      "id": "lali-miranda-2026-12-19",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
+      "notas": "Fechas 17, 18 y 19/12."
+    },
+    {
+      "id": "camionero-2026-12-19",
+      "artista": "Camionero",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "predio-ferro",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://indiehoy.com/agenda/camionero-en-ferro/",
+      "notas": ""
+    },
+    {
+      "id": "dios-salve-a-la-reina-rosario-2026-12-19",
+      "artista": "Dios Salve a la Reina",
+      "generos": [
+        "rock",
+        "tributo"
+      ],
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": false,
+      "lugar": "la-segunda-arena",
+      "estado": "venta",
+      "precioDesde": 40000,
+      "entradas": [],
+      "fuente": "https://indiehoy.com/agenda/dios-salve-a-la-reina-en-rosario/",
+      "notas": "Puertas 19:30."
+    },
+    {
+      "id": "rush-2027-01-15",
+      "artista": "Rush",
+      "titulo": "Fifty Something Tour",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-01-15T20:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://indiehoy.com/agenda/rush-argentina-2027-entradas/",
+      "notas": ""
+    },
+    {
+      "id": "karol-g-2027-02-05",
+      "artista": "Karol G",
+      "generos": [
+        "urbano",
+        "pop"
+      ],
+      "inicio": "2027-02-05T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "river",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://indiehoy.com/agenda/karol-g-en-argentina/",
+      "notas": ""
+    },
+    {
+      "id": "cosquin-rock-2027-02-06",
+      "artista": "Cosquín Rock 2027",
+      "titulo": "Día 1",
+      "festival": true,
+      "generos": [
+        "rock",
+        "festival"
+      ],
+      "inicio": "2027-02-06T14:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "aerodromo-punilla",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Cosquín Rock (oficial)",
+          "url": "https://cosquinrock.net/"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/cosquin-rock-2027-divididos-wos-babasonicos-los-fabulosos-cadillacs-y-mas-asi-es-la-grilla-dia-por-dia-6057/",
+      "notas": "Grilla parcial según la prensa (Crónica, Perfil); el día de cada artista está en cosquinrock.net.",
+      "lineup": [
+        "Divididos",
+        "Wos",
+        "Babasónicos",
+        "Los Fabulosos Cadillacs",
+        "Marilina Bertoldi",
+        "No Te Va Gustar",
+        "Ratones Paranoicos",
+        "Tan Biónica",
+        "Zoe Gotusso"
+      ]
+    },
+    {
+      "id": "cosquin-rock-2027-02-07",
+      "artista": "Cosquín Rock 2027",
+      "titulo": "Día 2",
+      "festival": true,
+      "generos": [
+        "rock",
+        "festival"
+      ],
+      "inicio": "2027-02-07T14:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "aerodromo-punilla",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Cosquín Rock (oficial)",
+          "url": "https://cosquinrock.net/"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/cosquin-rock-2027-divididos-wos-babasonicos-los-fabulosos-cadillacs-y-mas-asi-es-la-grilla-dia-por-dia-6057/",
+      "notas": "Grilla parcial según la prensa (Crónica, Perfil); el día de cada artista está en cosquinrock.net.",
+      "lineup": [
+        "Divididos",
+        "Wos",
+        "Babasónicos",
+        "Los Fabulosos Cadillacs",
+        "Marilina Bertoldi",
+        "No Te Va Gustar",
+        "Ratones Paranoicos",
+        "Tan Biónica",
+        "Zoe Gotusso"
+      ]
+    },
+    {
+      "id": "reik-cordoba-2027-02-18",
+      "artista": "Reik",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-02-18T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "quality-espacio",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.laganzua.net/conciertos/cordoba",
+      "notas": ""
+    },
+    {
+      "id": "sin-bandera-cordoba-2027-02-25",
+      "artista": "Sin Bandera",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-02-25T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "quality-espacio",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.laganzua.net/conciertos/cordoba",
+      "notas": ""
+    },
+    {
+      "id": "lollapalooza-2027-03-12",
+      "artista": "Lollapalooza Argentina 2027",
+      "titulo": "Día 1",
+      "festival": true,
+      "generos": [
+        "festival",
+        "pop",
+        "rock"
+      ],
+      "inicio": "2027-03-12T12:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "hipodromo-san-isidro",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/"
+        }
+      ],
+      "fuente": "https://www.forbesargentina.com/lifestyle/lollapalooza-argentina-2027-cuando-tocan-tini-travis-scott-the-killers-cuanto-cuestan-entradas-n101685",
+      "notas": "Grilla parcial según Forbes Argentina; el día de cada artista está en lollapaloozaar.com.",
+      "lineup": [
+        "Tini",
+        "Travis Scott",
+        "The Killers"
+      ]
+    },
+    {
+      "id": "lollapalooza-2027-03-13",
+      "artista": "Lollapalooza Argentina 2027",
+      "titulo": "Día 2",
+      "festival": true,
+      "generos": [
+        "festival",
+        "pop",
+        "rock"
+      ],
+      "inicio": "2027-03-13T12:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "hipodromo-san-isidro",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/"
+        }
+      ],
+      "fuente": "https://www.forbesargentina.com/lifestyle/lollapalooza-argentina-2027-cuando-tocan-tini-travis-scott-the-killers-cuanto-cuestan-entradas-n101685",
+      "notas": "Grilla parcial según Forbes Argentina; el día de cada artista está en lollapaloozaar.com.",
+      "lineup": [
+        "Tini",
+        "Travis Scott",
+        "The Killers"
+      ]
+    },
+    {
+      "id": "lollapalooza-2027-03-14",
+      "artista": "Lollapalooza Argentina 2027",
+      "titulo": "Día 3",
+      "festival": true,
+      "generos": [
+        "festival",
+        "pop",
+        "rock"
+      ],
+      "inicio": "2027-03-14T12:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "hipodromo-san-isidro",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/"
+        }
+      ],
+      "fuente": "https://www.forbesargentina.com/lifestyle/lollapalooza-argentina-2027-cuando-tocan-tini-travis-scott-the-killers-cuanto-cuestan-entradas-n101685",
+      "notas": "Grilla parcial según Forbes Argentina; el día de cada artista está en lollapaloozaar.com.",
+      "lineup": [
+        "Tini",
+        "Travis Scott",
+        "The Killers"
+      ]
+    },
+    {
+      "id": "camila-cordoba-2027-03-31",
+      "artista": "Camila",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-31T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "quality-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.laganzua.net/conciertos/cordoba",
+      "notas": ""
+    }
+  ]
+}

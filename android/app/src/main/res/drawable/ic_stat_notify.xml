@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <!-- Corchea blanca (los íconos de notificación son de un solo color) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M44,10h10v58a17,14 0,1 1,-10 -12.5Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M50,10h4c6,12 22,14 22,32c0,6 -2,10 -4,12c0,-12 -8,-18 -18,-20h-4Z"/>
+</vector>

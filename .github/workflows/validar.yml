@@ -1,0 +1,20 @@
+# Valida los datos cada vez que cambian (los sube la tarea programada). Si fallan, GitHub manda su mail de
+# "workflow failed" al dueño del repositorio y en la pestaña Actions se ve qué recital tiene el problema.
+name: Validar datos
+
+on:
+  push:
+    branches: [main]
+    paths: [www/data/**, scripts/validar.js]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validar.js

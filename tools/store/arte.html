@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Arte de Recitales AR</title>
+<!--
+  Arte para la Play Store y el ícono de la app. Lo usa tools/store/arte.mjs, que abre esta página en Edge sin
+  ventana y saca capturas. Parámetros: ?que=icono&tam=512 | ?que=destacado | ?que=splash&ancho=..&alto=..
+  El mismo dibujo está como vector en android/app/src/main/res/drawable/ic_launcher_fg.xml.
+-->
+<style>
+  @font-face { font-family: "Jakarta"; font-weight: 800; src: url("../../www/vendor/fonts/plus-jakarta-sans-latin-800-normal.woff2"); }
+  @font-face { font-family: "Jakarta"; font-weight: 600; src: url("../../www/vendor/fonts/plus-jakarta-sans-latin-600-normal.woff2"); }
+  html, body { margin: 0; padding: 0; overflow: hidden; font-family: "Jakarta", "Segoe UI", Roboto, system-ui, sans-serif; }
+  .icono { display: block; }
+  .fondo { background: linear-gradient(135deg, #5b2a86 0%, #c2185b 60%, #ff7a3d 100%); }
+  .destacado { width: 1024px; height: 500px; position: relative; overflow: hidden; color: #fff; }
+  .destacado svg.ondas { position: absolute; inset: 0; opacity: .18; }
+  .destacado .texto { position: absolute; left: 340px; top: 118px; right: 40px; }
+  .destacado h1 { font-size: 88px; font-weight: 800; margin: 0; line-height: 1; letter-spacing: -2px; }
+  .destacado p { font-size: 31px; font-weight: 600; margin: 22px 0 0; line-height: 1.25; opacity: .96; }
+  .destacado .pua { position: absolute; left: 50px; top: 85px; }
+  .splash { display: flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+<script>
+const q = new URLSearchParams(location.search);
+
+// Púa de guitarra blanca con una corchea magenta. viewBox 0 0 100 100.
+function pua(fondo) {
+  return `
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b2a86"/><stop offset=".6" stop-color="#c2185b"/><stop offset="1" stop-color="#ff7a3d"/>
+    </linearGradient>
+  </defs>
+  ${fondo ? `<rect width="100" height="100" fill="url(#g)"/>` : ""}
+  <path d="M50 15C71 15 83 23 83 37C83 55 63 79 50 86C37 79 17 55 17 37C17 23 29 15 50 15Z" fill="#fff"/>
+  <path d="M51 28h5v27a9 7.5 0 1 1-5-6.7Z" fill="#c2185b"/>
+  <path d="M54 28h2c3 6 11 7 11 16c0 3-1 5-2 6c0-6-4-9-9-10h-2Z" fill="#c2185b"/>`;
+}
+
+const que = q.get("que") || "icono";
+if (que === "icono") {
+  const t = Number(q.get("tam") || 512);
+  document.body.innerHTML = `<svg class="icono" width="${t}" height="${t}" viewBox="0 0 100 100">${pua(true)}</svg>`;
+} else if (que === "destacado") {
+  let ondas = "";
+  for (let i = 0; i < 26; i++) {
+    const h = 40 + Math.abs(Math.sin(i * 1.7)) * 220;
+    ondas += `<rect x="${i * 40 + 6}" y="${250 - h / 2}" width="22" height="${h}" rx="11" fill="#fff"/>`;
+  }
+  document.body.innerHTML = `
+    <div class="destacado fondo">
+      <svg class="ondas" width="1024" height="500">${ondas}</svg>
+      <svg class="pua" width="260" height="260" viewBox="0 0 100 100">${pua(false)}</svg>
+      <div class="texto">
+        <h1>Recitales AR</h1>
+        <p>Quién toca en todo el país: fechas, lugares y entradas. Seguí a tus bandas.</p>
+      </div>
+    </div>`;
+} else if (que === "splash") {
+  const w = Number(q.get("ancho")), h = Number(q.get("alto"));
+  const t = Math.round(Math.min(w, h) * 0.45);
+  document.body.innerHTML = `<div class="splash fondo" style="width:${w}px;height:${h}px">
+    <svg width="${t}" height="${t}" viewBox="0 0 100 100">${pua(false)}</svg></div>`;
+}
+</script>
+</body>
+</html>

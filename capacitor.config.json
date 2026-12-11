@@ -1,0 +1,15 @@
+{
+  "appId": "ar.cygosc.recitalesar",
+  "appName": "Recitales AR",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_notify",
+      "iconColor": "#C2185B"
+    }
+  },
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "appendUserAgent": "RecitalesAR/1.0 (+https://github.com/Cygosc/recitales-ar)"
+  }
+}

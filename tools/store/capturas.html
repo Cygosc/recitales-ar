@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Capturas de Recitales AR</title>
+<!--
+  Arma cada captura de la Play Store: carga la app (www/index.html) en un marco del tamaño de un teléfono y la deja
+  en el estado de la captura pedida (?n=1..5). Lo usa tools/store/capturas.mjs (necesita servir la raíz del proyecto
+  por http, no file://, para que la app pueda leer sus datos).
+-->
+<style>html, body { margin: 0; overflow: hidden; } iframe { border: 0; width: 412px; height: 824px; display: block; }</style>
+</head>
+<body>
+<iframe id="app"></iframe>
+<script>
+const n = Number(new URLSearchParams(location.search).get("n") || 1);
+const estados = {
+  1: {},
+  2: { bandas: [{ clave: "tini", nombre: "Tini" }, { clave: "divididos", nombre: "Divididos" }] },
+  3: { bandas: [{ clave: "tini", nombre: "Tini" }, { clave: "divididos", nombre: "Divididos" }], vistos: ["cosquin-rock-2027-02-06"] },
+  4: { provincia: "Córdoba" },
+  5: { bandas: [{ clave: "divididos", nombre: "Divididos" }] },
+};
+localStorage.clear();
+for (const [k, v] of Object.entries(estados[n] || {})) localStorage.setItem(k, JSON.stringify(v));
+const f = document.getElementById("app");
+f.src = "../../www/index.html";
+f.onload = () => setTimeout(() => {
+  const w = f.contentWindow, d = f.contentDocument;
+  // Como se ve en el teléfono con internet y los avisos activados (en la PC la app usa la copia incluida y no tiene avisos).
+  d.querySelector("#estado").textContent = d.querySelector("#estado").textContent.replace(/ · sin conexión.*$/, "");
+  const b = d.querySelector("#btn-avisos");
+  b.disabled = false; b.classList.add("activo"); b.textContent = "🔔 Avisos activados (tocá para apagarlos)";
+  if (n === 2) w.abrirDetalle("lollapalooza-2027-03-12");
+  if (n === 3) d.querySelector('[data-vista="bandas"]').click();
+  if (n === 5) w.abrirDetalle("cosquin-rock-2027-02-06");
+}, 700);
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Recitales AR</title>
+  <meta name="theme-color" content="#5b2a86">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <p class="kicker">🎸 Recitales AR</p>
+    <h1>¿Quién toca?</h1>
+    <div id="estado" class="estado">Buscando recitales…</div>
+  </header>
+
+  <nav class="vistas" role="tablist">
+    <button type="button" data-vista="todos" class="activo" role="tab">🎤 Próximos</button>
+    <button type="button" data-vista="bandas" role="tab">⭐ Mis bandas</button>
+    <button type="button" data-vista="guardados" role="tab">🔔 Agendados</button>
+  </nav>
+
+  <main>
+    <section class="filtros">
+      <form id="buscador" class="buscador" autocomplete="off" role="search">
+        <input id="texto" type="search" placeholder="Buscá una banda, artista o lugar" aria-label="Buscar">
+      </form>
+      <div class="fila-filtros">
+        <label class="select">📍
+          <select id="provincia" aria-label="Provincia"></select>
+        </label>
+        <label class="select">📅
+          <select id="periodo" aria-label="Cuándo">
+            <option value="todo">Cuando sea</option>
+            <option value="finde">Este finde</option>
+            <option value="semana">Próximos 7 días</option>
+            <option value="mes">Próximos 30 días</option>
+          </select>
+        </label>
+      </div>
+      <div id="generos" class="generos"></div>
+    </section>
+
+    <div id="ayuda-vista" class="ayuda-vista" hidden></div>
+    <div class="acciones">
+      <button id="btn-avisos" type="button">🔔 Activar avisos</button>
+    </div>
+
+    <h2>Recitales <span id="cuantos" class="cuantos"></span></h2>
+    <div id="lista" class="lista"></div>
+
+    <footer>
+      <p class="nota">Se actualiza los lunes, miércoles y viernes con agendas, ticketeras y medios.</p>
+      <button id="recomendar" class="boton-pie" type="button">📲 Recomendá la app a tus amigos</button>
+      <button id="cafecito" class="boton-pie cafecito" type="button" hidden>☕ ¿Te sirve la app? Invitame un cafecito</button>
+      <p class="legal">Recitales AR no es una app oficial ni está afiliada a artistas, productoras ni ticketeras.
+        Comprá siempre en los sitios oficiales que figuran en cada recital.
+        <a href="https://cygosc.github.io/recitales-ar/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a></p>
+    </footer>
+  </main>
+
+  <!-- Detalle de un recital -->
+  <div id="detalle" class="hoja" hidden>
+    <div class="hoja-caja" role="dialog" aria-modal="true" aria-labelledby="det-artista">
+      <button type="button" class="cerrar" id="det-cerrar" aria-label="Cerrar">✕</button>
+      <div id="det-contenido"></div>
+    </div>
+  </div>
+
+  <!-- Compartir un recital o la app -->
+  <div id="compartir" class="hoja" hidden>
+    <div class="hoja-caja" role="dialog" aria-modal="true" aria-labelledby="compartir-titulo">
+      <h3 id="compartir-titulo">Compartir</h3>
+      <p id="compartir-vista" class="compartir-vista"></p>
+      <div class="compartir-opciones">
+        <button type="button" data-red="whatsapp"><span class="red" style="--c:#25d366">💬</span>WhatsApp</button>
+        <button type="button" data-red="telegram"><span class="red" style="--c:#229ed9">✈️</span>Telegram</button>
+        <button type="button" data-red="x"><span class="red" style="--c:#111">𝕏</span>X</button>
+        <button type="button" data-red="facebook"><span class="red" style="--c:#1877f2">f</span>Facebook</button>
+        <button type="button" data-red="copiar"><span class="red" style="--c:#5b6b7f">📋</span>Copiar texto</button>
+        <button type="button" data-red="link"><span class="red" style="--c:#5b2a86">🔗</span>Copiar link</button>
+        <button type="button" data-red="mas"><span class="red" style="--c:#c2185b">⋯</span>Más opciones</button>
+      </div>
+      <div class="hoja-botones">
+        <button type="button" id="compartir-cerrar">Cerrar</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

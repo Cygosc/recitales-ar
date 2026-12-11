@@ -1,0 +1,54 @@
+# Versión 1.0 (versionCode 1) — notas para Play Console
+
+Primera versión publicada en Google Play. Va primero a la **prueba cerrada** (paso 7 de la
+[guía](guia-google-play.md)) y después, sin cambios o con la 1.1 de la prueba, a **Producción** (paso 8).
+
+- **Recitales de todo el país:** lista de los próximos 180 días con fecha, hora (o "a confirmar"), lugar, ciudad,
+  estado de la venta, precio desde y links a la ticketera oficial. La carga una tarea en la nube los lunes, miércoles y
+  viernes (`tareas/actualizar-recitales.md`) y la app la descarga de GitHub cada vez que se abre; sin internet usa la
+  última copia.
+- **Festivales por día** con su grilla; cada artista de la grilla se puede seguir.
+- **Filtros:** provincia, fecha (este finde, 7 días, 30 días), géneros y buscador (encuentra artistas dentro de las
+  grillas).
+- **Mis bandas (⭐):** al abrir la app avisa las fechas nuevas de las bandas que seguís y las marca como "Nuevo".
+- **Agendados (🔔):** recordatorios el día anterior a las 20:00, 3 horas antes y cuando empieza la venta (si se conoce).
+- **Detalle:** Cómo llegar (Google Maps), agregar a Google Calendar, compartir (WhatsApp, Telegram, X, Facebook, copiar,
+  menú de Android) con el link a Play Store.
+- **Diseño:** degradado violeta, magenta y naranja, tipografía Plus Jakarta Sans, modo oscuro automático, ícono de púa
+  con una corchea.
+- **Monetización:** un banner de AdMob fijo abajo y el botón "Invitame un cafecito".
+- **Técnico:** Capacitor 7, Android 7 a 16 (minSdk 24, targetSdk 36), R8 activado, sin permiso de ubicación ni de
+  alarmas exactas. Permisos: internet y notificaciones.
+
+## Antes de generar el AAB
+
+- [ ] IDs reales de AdMob en `android/app/src/main/res/values/strings.xml` y `www/app.js` (`ANUNCIOS`, `prueba: false`).
+- [ ] Política de privacidad publicada en `https://cygosc.github.io/recitales-ar/privacidad.html`.
+- [ ] Repositorio `Cygosc/recitales-ar` público con los datos (si no, la app muestra solo la copia incluida).
+- [ ] `npm run release-check` sin errores.
+
+## Cómo generar el AAB
+
+1. Pausá OneDrive.
+2. Android Studio → **Build → Generate Signed App Bundle or APK** → Android App Bundle → clave nueva en
+   `H:\OneDrive\Diego\Claves\Recitales-AR\` (alias `upload`) → `release`.
+3. El archivo queda en `H:\AndroidBuild\RecitalesAR\app\outputs\bundle\release\app-release.aab`. Avisame y lo reviso
+   antes de subirlo.
+
+## Nombre de la versión
+
+```
+1.0
+```
+
+## Notas de la versión
+
+```
+<es-419>
+¡Primera versión de Recitales AR! 🎸
+• Recitales y festivales de todo el país, con fecha, lugar y links a las entradas.
+• Filtrá por provincia, fecha y género, o buscá tu banda.
+• Seguí a tus bandas y enterate cuando anuncian fecha nueva.
+• Agendá un show y te avisamos el día antes y unas horas antes.
+</es-419>
+```
