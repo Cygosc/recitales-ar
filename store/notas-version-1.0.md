@@ -14,9 +14,9 @@ Primera versión publicada en Google Play. Va primero a la **prueba cerrada** (p
 - **Agendados (🔔):** recordatorios el día anterior a las 20:00, 3 horas antes y cuando empieza la venta (si se conoce).
 - **Detalle:** Cómo llegar (Google Maps), agregar a Google Calendar, compartir (WhatsApp, Telegram, X, Facebook, copiar,
   menú de Android) con el link a Play Store.
-- **Diseño:** degradado violeta, magenta y naranja, tipografía Plus Jakarta Sans, modo oscuro automático, ícono de púa
+- **Diseño:** la misma paleta azul de Cortes CABA (app hermana), tipografía Plus Jakarta Sans, modo oscuro automático, ícono de púa
   con una corchea.
-- **Monetización:** un banner de AdMob fijo abajo y el botón "Invitame un cafecito".
+- **Monetización:** un banner de AdMob fijo abajo y el botón dorado "☕ ¿Te sirve la app? Invitame un cafecito" (mismo link y estilo que Cortes CABA).
 - **Técnico:** Capacitor 7, Android 7 a 16 (minSdk 24, targetSdk 36), R8 activado, sin permiso de ubicación ni de
   alarmas exactas. Permisos: internet y notificaciones.
 

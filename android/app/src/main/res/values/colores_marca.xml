@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Colores de Recitales AR (iguales a los de www/styles.css) -->
-    <color name="marca_violeta">#5B2A86</color>
-    <color name="marca_magenta">#C2185B</color>
-    <color name="marca_naranja">#FF7A3D</color>
-    <color name="marca_fondo">#F7F4FA</color>
+    <!-- Colores de Recitales AR = los de Cortes CABA, su app hermana (iguales a los de www/styles.css).
+         marca_violeta quedó como nombre histórico: es el azul primario. -->
+    <color name="marca_violeta">#1D5FBF</color>
+    <color name="marca_lila">#3D8FD6</color>
+    <color name="marca_celeste">#5BB8E8</color>
+    <color name="marca_fondo">#F2F6FA</color>
 </resources>
