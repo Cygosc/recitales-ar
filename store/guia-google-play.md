@@ -11,22 +11,22 @@ Cortes CABA (marcado con 💡). Todo lo que hay que copiar y pegar está en bloq
 | ID del paquete (no se puede cambiar nunca) | `ar.cygosc.recitalesar` |
 | Versión | 1.0 (versionCode 1) |
 | Correo | `cygosc@gmail.com` |
-| Sitio web | `https://cygosc.github.io` |
+| Sitio web | `https://xibosoluciones.com` |
 | Política de privacidad | `https://cygosc.github.io/recitales-ar/privacidad.html` |
 | Repositorio de datos | `https://github.com/Cygosc/recitales-ar` (público) |
 
 ---
 
-## Paso 0 — Lo que hace falta antes de empezar (lo preparo yo cuando me digas)
+## Paso 0 — Lo que hace falta antes de empezar ✅ (hecho el 2026-12-10)
 
-1. **Repositorio público `Cygosc/recitales-ar` en GitHub** con este proyecto. La app descarga de ahí
+1. ✅ **Repositorio público `Cygosc/recitales-ar` en GitHub** con este proyecto. La app descarga de ahí
    `www/data/recitales.json` y `www/data/lugares.json`; mientras no exista, usa la copia incluida en la app.
-2. **Política de privacidad publicada** en `https://cygosc.github.io/recitales-ar/privacidad.html` (copiar
+2. ✅ **Política de privacidad publicada** en `https://cygosc.github.io/recitales-ar/privacidad.html` (copiar
    [web/privacidad.html](web/privacidad.html) al repositorio de `cygosc.github.io`, carpeta `recitales-ar/`).
-3. **Secretos para el mail de aviso** en el repo nuevo (Settings → Secrets and variables → Actions), los mismos tres
+3. ✅ **Secretos para el mail de aviso** en el repo nuevo (Settings → Secrets and variables → Actions), los mismos tres
    que tiene Cortes CABA: `MAIL_USUARIO`, `MAIL_CLAVE` (contraseña de aplicación) y `MAIL_DESTINO`. Los cargás vos:
    no se pueden copiar de un repo a otro.
-4. **Tarea programada en la nube** "Recitales AR" (lunes, miércoles y viernes a las 9:00 de Argentina) con las
+4. ✅ **Tarea programada en la nube** "Recitales AR" (lunes, miércoles y viernes a las 9:00 de Argentina) con las
    instrucciones de [../tareas/actualizar-recitales.md](../tareas/actualizar-recitales.md). Cuando exista, poné su
    link en `rutina=` de `.github/workflows/aviso-mail.yml`. ✅ Creada: https://claude.ai/code/routines/trig_01TZ2RNp9JDM5n94KWpQghVQ
 
@@ -49,7 +49,10 @@ Usás la misma cuenta de AdMob de Karen, PesoTrack y Cortes CABA (ya tiene tu `a
 6. **Agregar bloque de anuncios** → **Banner** → nombre `Banner inferior` → **Crear bloque de anuncios**.
 7. Copiá el **ID del bloque de anuncios**, del tipo `ca-app-pub-7512587545135575/XXXXXXXXXX` (con `/`).
 8. **Pasame los dos IDs.** Yo los pongo en la app (`android/app/src/main/res/values/strings.xml` y `ANUNCIOS` en
-   `www/app.js`) y apago el modo prueba. Hoy la app usa los IDs de prueba de Google y muestra "Test Ad".
+   `www/app.js`) y apago el modo prueba.
+   - ✅ Bloque "Banner inferior": `ca-app-pub-7512587545135575/1404391941` (ya está en `www/app.js`).
+   - ⏳ Falta el **ID de la app** (el que tiene `~`): está en AdMob → **Apps → Recitales AR → Configuración de la app**.
+     Hasta tenerlo, la app sigue en modo prueba y muestra "Test Ad".
 
 **Dispositivo de prueba (importante):**
 
@@ -253,11 +256,13 @@ no está afiliada.
 | Categoría | **Eventos** |
 | Etiquetas | Hasta 5 de la lista (por ejemplo: Conciertos, Música, Eventos, Entradas) |
 | Correo electrónico | `cygosc@gmail.com` |
-| Sitio web | `https://cygosc.github.io` |
+| Sitio web | `https://xibosoluciones.com` |
 | Teléfono | Vacío |
 
-💡 En **Sitio web** va la raíz `https://cygosc.github.io`, sin carpeta: AdMob busca ahí el `app-ads.txt` para verificar
-que la app es tuya.
+💡 En **Sitio web** va la raíz `https://xibosoluciones.com`, sin carpeta: AdMob busca ahí el `app-ads.txt` para
+verificar que la app es tuya. Ya está publicado y tiene tu ID de editor
+(`https://xibosoluciones.com/app-ads.txt` → `google.com, pub-7512587545135575, DIRECT, f08c47fec0942fa0`).
+Si algún día cambiás de sitio, el `app-ads.txt` tiene que estar en la raíz del sitio nuevo.
 
 ---
 
@@ -304,7 +309,9 @@ cerrada, es normal que AdMob diga "configuración incompleta" y que haya pocos a
 1. Esperá 1 o 2 días después de que salga en Producción, hasta que aparezca buscándola en Play Store.
 2. AdMob → **Apps → Recitales AR → Configuración de la app** → **Tiendas de aplicaciones → Agregar** → **Google Play**
    → buscá `ar.cygosc.recitalesar` → **Agregar**.
-3. Revisá que en **Apps → Ver todas → app-ads.txt** figure como verificado.
+3. Revisá que en **Apps → Ver todas → app-ads.txt** figure como verificado (lo lee de `https://xibosoluciones.com/app-ads.txt`).
+4. Sumá Recitales AR a la portada de https://xibosoluciones.com, junto a PesoTrack y Karen (carpeta
+   `H:\OneDrive\Diego\XiboSolucionesWeb`).
 
 ---
 

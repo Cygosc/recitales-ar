@@ -22,9 +22,10 @@ Primera versión publicada en Google Play. Va primero a la **prueba cerrada** (p
 
 ## Antes de generar el AAB
 
-- [ ] IDs reales de AdMob en `android/app/src/main/res/values/strings.xml` y `www/app.js` (`ANUNCIOS`, `prueba: false`).
-- [ ] Política de privacidad publicada en `https://cygosc.github.io/recitales-ar/privacidad.html`.
-- [ ] Repositorio `Cygosc/recitales-ar` público con los datos (si no, la app muestra solo la copia incluida).
+- [x] ID del banner de AdMob en `www/app.js` (`ca-app-pub-7512587545135575/1404391941`).
+- [ ] ID de la app de AdMob (con `~`) en `android/app/src/main/res/values/strings.xml` y `prueba: false` en `www/app.js`.
+- [x] Política de privacidad publicada en `https://cygosc.github.io/recitales-ar/privacidad.html`.
+- [x] Repositorio `Cygosc/recitales-ar` público con los datos (si no, la app muestra solo la copia incluida).
 - [ ] `npm run release-check` sin errores.
 
 ## Cómo generar el AAB
