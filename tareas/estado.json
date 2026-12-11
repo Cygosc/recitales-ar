@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "resultado": "ok",
-  "recitales": 22,
-  "nuevos": 22,
-  "resumen": "Carga inicial hecha a mano al crear la app: recitales de CABA (tomados de Cortes CABA), Cosquín Rock y Lollapalooza 2027, y fechas en Rosario y Córdoba.",
+  "recitales": 49,
+  "nuevos": 27,
+  "resumen": "Se agregaron Foo Fighters y U2 (River), Tan Biónica, María Becerra, Reik, Ha*Ash y Louis Tomlinson (Movistar Arena/Córdoba), la gira de Duki por Neuquén, Salta, Tucumán y Mendoza, Quilmes Rock 2027 (3 días) y las 9 noches del Festival de Cosquín. Se completaron las grillas por día de Cosquín Rock y Lollapalooza y se marcó agotado Tan Biónica 11/2. Sin cancelaciones ni recitales vencidos.",
   "detalle": ""
 }

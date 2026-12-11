@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "recitales": [
     {
       "id": "airbag-2026-12-11",
@@ -214,9 +214,221 @@
       "confirmado": true,
       "lugar": "movistar-arena",
       "estado": "venta",
-      "entradas": [],
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
       "fuente": "https://indiehoy.com/agenda/rush-argentina-2027-entradas/",
-      "notas": ""
+      "notas": "Hora sin confirmar (las fuentes dicen 17, 19 o 20 h). Venta por la web del Movistar Arena."
+    },
+    {
+      "id": "festival-cosquin-2027-01-23",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 1",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-23T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-24",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 2",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-24T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-25",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 3",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-25T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-26",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 4",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-26T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-27",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 5",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-27T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-28",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 6",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-28T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-29",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 7",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-29T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-30",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 8",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-30T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+    },
+    {
+      "id": "festival-cosquin-2027-01-31",
+      "artista": "Festival Nacional de Folklore de Cosquín 2027",
+      "titulo": "Luna 9",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "inicio": "2027-01-31T22:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza Próspero Molina",
+        "direccion": "Cosquín",
+        "ciudad": "Cosquín",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
     },
     {
       "id": "karol-g-2027-02-05",
@@ -227,12 +439,12 @@
       ],
       "inicio": "2027-02-05T21:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
+      "confirmado": true,
       "lugar": "river",
       "estado": "venta",
       "entradas": [],
       "fuente": "https://indiehoy.com/agenda/karol-g-en-argentina/",
-      "notas": ""
+      "notas": "Primer show en River; confirmado por varios medios."
     },
     {
       "id": "cosquin-rock-2027-02-06",
@@ -255,18 +467,54 @@
         }
       ],
       "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/cosquin-rock-2027-divididos-wos-babasonicos-los-fabulosos-cadillacs-y-mas-asi-es-la-grilla-dia-por-dia-6057/",
-      "notas": "Grilla parcial según la prensa (Crónica, Perfil); el día de cada artista está en cosquinrock.net.",
+      "notas": "Grilla por día según Crónica (lista parcial); el resto está en cosquinrock.net.",
       "lineup": [
         "Divididos",
+        "Ciro y Los Persas",
+        "El Mató a un Policía Motorizado",
         "Wos",
-        "Babasónicos",
-        "Los Fabulosos Cadillacs",
-        "Marilina Bertoldi",
         "No Te Va Gustar",
+        "Los Cafres",
+        "Guasones",
+        "Los Gardelitos",
         "Ratones Paranoicos",
-        "Tan Biónica",
-        "Zoe Gotusso"
+        "Jorge Drexler",
+        "Illya Kuryaki and the Valderramas",
+        "La Mississippi",
+        "Lisandro Aristimuño",
+        "Usted Señalemelo",
+        "Capital Cities",
+        "Nation of Language",
+        "Zoe Gotusso",
+        "Cruzando el Charco",
+        "Piti Fernández",
+        "El Zar",
+        "Marilina Bertoldi",
+        "Richie Hawtin",
+        "Camionero"
       ]
+    },
+    {
+      "id": "maria-becerra-2027-02-06",
+      "artista": "María Becerra",
+      "titulo": "Quimera Tour",
+      "generos": [
+        "pop",
+        "urbano"
+      ],
+      "inicio": "2027-02-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://elintransigente.com/2026/09/maria-becerra-quimera-tour-2/",
+      "notas": "Función sumada al Quimera Tour según prensa; confirmar en la web del Movistar Arena."
     },
     {
       "id": "cosquin-rock-2027-02-07",
@@ -289,18 +537,92 @@
         }
       ],
       "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/cosquin-rock-2027-divididos-wos-babasonicos-los-fabulosos-cadillacs-y-mas-asi-es-la-grilla-dia-por-dia-6057/",
-      "notas": "Grilla parcial según la prensa (Crónica, Perfil); el día de cada artista está en cosquinrock.net.",
+      "notas": "Grilla por día según Crónica (lista parcial); el resto está en cosquinrock.net.",
       "lineup": [
-        "Divididos",
-        "Wos",
-        "Babasónicos",
         "Los Fabulosos Cadillacs",
-        "Marilina Bertoldi",
-        "No Te Va Gustar",
-        "Ratones Paranoicos",
+        "Babasónicos",
+        "Las Pastillas del Abuelo",
+        "Las Pelotas",
         "Tan Biónica",
-        "Zoe Gotusso"
+        "La Delio Valdez",
+        "El Kuelgue",
+        "Catupecu Machu",
+        "Kapanga",
+        "La Kermesse Redonda",
+        "Peces Raros",
+        "Q'Lokura",
+        "Marilina Bertoldi",
+        "Jack Johnson",
+        "Gustavo Cordera",
+        "Nonpalidece",
+        "La Chancha Muda",
+        "La Cumbia Rock",
+        "El Plan de la Mariposa",
+        "Silvestre y La Naranja"
       ]
+    },
+    {
+      "id": "tan-bionica-2027-02-11",
+      "artista": "Tan Biónica",
+      "generos": [
+        "pop",
+        "rock"
+      ],
+      "inicio": "2027-02-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "agotado",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://viapais.com.ar/urbano/tanbionica-movistararena-preciosentradas_0_zAOBke2B6T.html",
+      "notas": "Agotó en minutos. Hora sin confirmar (20 o 21 h)."
+    },
+    {
+      "id": "tan-bionica-2027-02-12",
+      "artista": "Tan Biónica",
+      "generos": [
+        "pop",
+        "rock"
+      ],
+      "inicio": "2027-02-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://elintransigente.com/2026/09/tan-bionica-movistar-arena-2/",
+      "notas": "Segunda fecha sumada tras agotar la primera. Hora sin confirmar."
+    },
+    {
+      "id": "reik-2027-02-14",
+      "artista": "Reik",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-02-14T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "precioDesde": 90000,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/reik-en-argentina/",
+      "notas": "Hora sin confirmar."
     },
     {
       "id": "reik-cordoba-2027-02-18",
@@ -314,8 +636,8 @@
       "lugar": "quality-espacio",
       "estado": "venta",
       "entradas": [],
-      "fuente": "https://www.laganzua.net/conciertos/cordoba",
-      "notas": ""
+      "fuente": "https://www.airedesantafe.com.ar/entradas-reik-argentina-2027-cuando-salen-la-venta-precios-y-como-comprar-sus-shows-n660503",
+      "notas": "Según Aire de Santa Fe sería en Quality Arena (otras listas dicen Quality Espacio); confirmar sala."
     },
     {
       "id": "sin-bandera-cordoba-2027-02-25",
@@ -331,6 +653,44 @@
       "entradas": [],
       "fuente": "https://www.laganzua.net/conciertos/cordoba",
       "notas": ""
+    },
+    {
+      "id": "foo-fighters-2027-02-25",
+      "artista": "Foo Fighters",
+      "titulo": "Take Cover Tour",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-02-25T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "river",
+      "estado": "venta",
+      "precioDesde": 115000,
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/foo-fighters-argentina-2027/",
+      "notas": "Hora sin confirmar. Venta solo por All Access."
+    },
+    {
+      "id": "ha-ash-cordoba-2027-03-11",
+      "artista": "Ha*Ash",
+      "titulo": "No Me Hablen de Amor",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "quality-espacio",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://elintransigente.com/2026/09/ha-ash-gira-argentina-2027/",
+      "notas": "Sala sin confirmar ('Quality de Córdoba')."
     },
     {
       "id": "lollapalooza-2027-03-12",
@@ -353,13 +713,23 @@
           "url": "https://www.allaccess.com.ar/"
         }
       ],
-      "fuente": "https://www.forbesargentina.com/lifestyle/lollapalooza-argentina-2027-cuando-tocan-tini-travis-scott-the-killers-cuanto-cuestan-entradas-n101685",
-      "notas": "Grilla parcial según Forbes Argentina; el día de cada artista está en lollapaloozaar.com.",
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/lollapalooza-argentina-2027-confirmo-el-lineup-por-dia-que-artistas-tocaran-el-viernes-sabado-y-domingo/",
+      "notas": "Grilla por día según Crónica (lista parcial). Pase diario en preventa 1 $32.500 + cargo; 3 Day Pass $65.834.",
       "lineup": [
-        "Tini",
-        "Travis Scott",
-        "The Killers"
-      ]
+        "The Killers",
+        "The Neighbourhood",
+        "Fontaines D.C.",
+        "The Prodigy",
+        "Dillom",
+        "RAYE",
+        "Natalia Lacunza",
+        "Kchiporros",
+        "Santos Bravos",
+        "Folgar",
+        "Marlon Hoffstadt",
+        "Boys Noize"
+      ],
+      "precioDesde": 32500
     },
     {
       "id": "lollapalooza-2027-03-13",
@@ -382,13 +752,22 @@
           "url": "https://www.allaccess.com.ar/"
         }
       ],
-      "fuente": "https://www.forbesargentina.com/lifestyle/lollapalooza-argentina-2027-cuando-tocan-tini-travis-scott-the-killers-cuanto-cuestan-entradas-n101685",
-      "notas": "Grilla parcial según Forbes Argentina; el día de cada artista está en lollapaloozaar.com.",
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/lollapalooza-argentina-2027-confirmo-el-lineup-por-dia-que-artistas-tocaran-el-viernes-sabado-y-domingo/",
+      "notas": "Grilla por día según Crónica (lista parcial). Pase diario en preventa 1 $32.500 + cargo; 3 Day Pass $65.834.",
       "lineup": [
-        "Tini",
         "Travis Scott",
-        "The Killers"
-      ]
+        "TINI",
+        "Queens of the Stone Age",
+        "Rawayana",
+        "Geese",
+        "SLAYYYTER",
+        "Un Poco de Ruido",
+        "Four Tet",
+        "Sammy Virji",
+        "Tiga",
+        "Francisca Valenzuela"
+      ],
+      "precioDesde": 32500
     },
     {
       "id": "lollapalooza-2027-03-14",
@@ -411,13 +790,129 @@
           "url": "https://www.allaccess.com.ar/"
         }
       ],
-      "fuente": "https://www.forbesargentina.com/lifestyle/lollapalooza-argentina-2027-cuando-tocan-tini-travis-scott-the-killers-cuanto-cuestan-entradas-n101685",
-      "notas": "Grilla parcial según Forbes Argentina; el día de cada artista está en lollapaloozaar.com.",
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/lollapalooza-argentina-2027-confirmo-el-lineup-por-dia-que-artistas-tocaran-el-viernes-sabado-y-domingo/",
+      "notas": "Grilla por día según Crónica (lista parcial). Pase diario en preventa 1 $32.500 + cargo; 3 Day Pass $65.834.",
       "lineup": [
-        "Tini",
-        "Travis Scott",
-        "The Killers"
-      ]
+        "Charli xcx",
+        "David Guetta",
+        "Sombr",
+        "Cage the Elephant",
+        "Dominic Fike",
+        "Lola Young",
+        "Leon Bridges",
+        "Usted Señalemelo",
+        "K4OS",
+        "The Avalanches",
+        "Ninajirachi"
+      ],
+      "precioDesde": 32500
+    },
+    {
+      "id": "ha-ash-2027-03-17",
+      "artista": "Ha*Ash",
+      "titulo": "No Me Hablen de Amor",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://elintransigente.com/2026/09/ha-ash-gira-argentina-2027/",
+      "notas": "Fecha según El Intransigente; confirmar. También Córdoba 11/3 y Rosario 12/3."
+    },
+    {
+      "id": "duki-neuquen-2027-03-19",
+      "artista": "Duki",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "inicio": "2027-03-19T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Ruca Che",
+        "ciudad": "Neuquén",
+        "provincia": "Neuquén"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "u2-2027-03-23",
+      "artista": "U2",
+      "titulo": "The Greatest Show on Earth",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-03-23T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "river",
+      "estado": "venta",
+      "precioDesde": 120000,
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/event/u2"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/u2-argentina-2027/",
+      "notas": "Invitado: Beck. Hora sin confirmar. Algunas notas mencionan una fecha más (29/3) y otras dicen que hay agotadas: verificar en All Access."
+    },
+    {
+      "id": "u2-2027-03-25",
+      "artista": "U2",
+      "titulo": "The Greatest Show on Earth",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-03-25T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "river",
+      "estado": "venta",
+      "precioDesde": 120000,
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/event/u2"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/u2-argentina-2027/",
+      "notas": "Invitado: Beck. Hora sin confirmar. Algunas notas mencionan una fecha más (29/3) y otras dicen que hay agotadas: verificar en All Access."
+    },
+    {
+      "id": "u2-2027-03-27",
+      "artista": "U2",
+      "titulo": "The Greatest Show on Earth",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-03-27T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "river",
+      "estado": "venta",
+      "precioDesde": 120000,
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/event/u2"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/u2-argentina-2027/",
+      "notas": "Invitado: Beck. Hora sin confirmar. Algunas notas mencionan una fecha más (29/3) y otras dicen que hay agotadas: verificar en All Access."
     },
     {
       "id": "camila-cordoba-2027-03-31",
@@ -433,6 +928,202 @@
       "entradas": [],
       "fuente": "https://www.laganzua.net/conciertos/cordoba",
       "notas": ""
+    },
+    {
+      "id": "louis-tomlinson-2027-04-02",
+      "artista": "Louis Tomlinson",
+      "titulo": "How Did We Get Here? World Tour",
+      "generos": [
+        "pop",
+        "rock"
+      ],
+      "inicio": "2027-04-02T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "precioDesde": 85000,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/louis-tomlinson-argentina-2027/",
+      "notas": "Entradas $85.000 a $230.000 + cargo según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "duki-salta-2027-04-03",
+      "artista": "Duki",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "inicio": "2027-04-03T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Estadio Delmi",
+        "ciudad": "Salta",
+        "provincia": "Salta"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "duki-tucuman-2027-04-04",
+      "artista": "Duki",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "inicio": "2027-04-04T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Palacio de los Deportes",
+        "ciudad": "San Miguel de Tucumán",
+        "provincia": "Tucumán"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "quilmes-rock-2027-04-16",
+      "artista": "Quilmes Rock 2027",
+      "titulo": "Día 1",
+      "festival": true,
+      "lineup": [
+        "Divididos",
+        "Cordera de la Cabeza",
+        "Ratones Paranoicos",
+        "Catupecu Machu",
+        "2 Minutos",
+        "Cruzando el Charco",
+        "Kapanga",
+        "La Mississippi",
+        "Turf"
+      ],
+      "generos": [
+        "rock",
+        "festival"
+      ],
+      "inicio": "2027-04-16T14:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Quilmes Rock 2027 (sede a confirmar)",
+        "ciudad": "Buenos Aires",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Enigma",
+          "url": "https://www.enigmatickets.com/"
+        }
+      ],
+      "fuente": "https://mercado.com.ar/agenda/quilmes-rock-2027-difundio-su-grilla-por-dia-y-una-promocion-con-galicia-visa",
+      "notas": "Sede y hora sin confirmar; grilla por día según Mercado."
+    },
+    {
+      "id": "quilmes-rock-2027-04-17",
+      "artista": "Quilmes Rock 2027",
+      "titulo": "Día 2",
+      "festival": true,
+      "lineup": [
+        "Babasónicos",
+        "Jet",
+        "Las Pelotas",
+        "El Mató a un Policía Motorizado",
+        "Camionero",
+        "Fricción!",
+        "Marilina Bertoldi",
+        "Mi Amigo Invencible",
+        "Virus"
+      ],
+      "generos": [
+        "rock",
+        "festival"
+      ],
+      "inicio": "2027-04-17T14:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Quilmes Rock 2027 (sede a confirmar)",
+        "ciudad": "Buenos Aires",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Enigma",
+          "url": "https://www.enigmatickets.com/"
+        }
+      ],
+      "fuente": "https://mercado.com.ar/agenda/quilmes-rock-2027-difundio-su-grilla-por-dia-y-una-promocion-con-galicia-visa",
+      "notas": "Sede y hora sin confirmar; grilla por día según Mercado."
+    },
+    {
+      "id": "quilmes-rock-2027-04-18",
+      "artista": "Quilmes Rock 2027",
+      "titulo": "Día 3",
+      "festival": true,
+      "lineup": [
+        "Los Fabulosos Cadillacs",
+        "Fito Páez",
+        "Jorge Drexler",
+        "Los Auténticos Caligaris",
+        "Alejandro Lerner",
+        "Ángela Torres",
+        "Bandalos Chinos",
+        "Dante Spinetta"
+      ],
+      "generos": [
+        "rock",
+        "festival"
+      ],
+      "inicio": "2027-04-18T14:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Quilmes Rock 2027 (sede a confirmar)",
+        "ciudad": "Buenos Aires",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Enigma",
+          "url": "https://www.enigmatickets.com/"
+        }
+      ],
+      "fuente": "https://mercado.com.ar/agenda/quilmes-rock-2027-difundio-su-grilla-por-dia-y-una-promocion-con-galicia-visa",
+      "notas": "Sede y hora sin confirmar; grilla por día según Mercado."
+    },
+    {
+      "id": "duki-mendoza-2027-05-15",
+      "artista": "Duki",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "inicio": "2027-05-15T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Arena Maipú",
+        "ciudad": "Maipú",
+        "provincia": "Mendoza"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     }
   ]
 }
