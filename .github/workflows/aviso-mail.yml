@@ -33,7 +33,7 @@ jobs:
             case $(date -d "$dia" +%u) in 1|3|5) break ;; esac
           done
           run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-          rutina="https://claude.ai/code/routines"   # reemplazar por el link de la rutina "Recitales AR" cuando exista
+          rutina="https://claude.ai/code/routines/trig_01TZ2RNp9JDM5n94KWpQghVQ"
           enviar=true
           if [ -f tareas/estado.json ] && jq -e . tareas/estado.json >/dev/null 2>&1; then
             fecha=$(jq -r '.fecha // ""' tareas/estado.json)

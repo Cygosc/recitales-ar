@@ -28,7 +28,7 @@ Cortes CABA (marcado con 💡). Todo lo que hay que copiar y pegar está en bloq
    no se pueden copiar de un repo a otro.
 4. **Tarea programada en la nube** "Recitales AR" (lunes, miércoles y viernes a las 9:00 de Argentina) con las
    instrucciones de [../tareas/actualizar-recitales.md](../tareas/actualizar-recitales.md). Cuando exista, poné su
-   link en `rutina=` de `.github/workflows/aviso-mail.yml`.
+   link en `rutina=` de `.github/workflows/aviso-mail.yml`. ✅ Creada: https://claude.ai/code/routines/trig_01TZ2RNp9JDM5n94KWpQghVQ
 
 ---
 
