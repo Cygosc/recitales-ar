@@ -9,8 +9,7 @@ const DIAS_A_MOSTRAR = 180;
 // Para publicar: poner el ID real del bloque de anuncios, "prueba: false" y el ID de la app en
 // android/app/src/main/res/values/strings.xml (admob_app_id). Ver store/guia-google-play.md, paso 1.
 const ANUNCIOS = {
-  // Sigue en true hasta tener el ID de la app (con "~") en strings.xml: con prueba = true AdMob muestra "Test Ad".
-  prueba: true,
+  prueba: false,
   bannerId: "ca-app-pub-7512587545135575/1404391941", // bloque "Banner inferior" de Recitales AR
 };
 // Aportes voluntarios. Vacío = no se muestra el botón.

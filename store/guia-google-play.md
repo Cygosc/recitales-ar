@@ -32,7 +32,7 @@ Cortes CABA (marcado con 💡). Todo lo que hay que copiar y pegar está en bloq
 
 ---
 
-## Paso 1 — AdMob: crear la app y el bloque de anuncios
+## Paso 1 — AdMob: crear la app y el bloque de anuncios ✅ (hecho el 2026-12-10)
 
 Usás la misma cuenta de AdMob de Karen, PesoTrack y Cortes CABA (ya tiene tu `app-ads.txt` publicado).
 
@@ -51,8 +51,7 @@ Usás la misma cuenta de AdMob de Karen, PesoTrack y Cortes CABA (ya tiene tu `a
 8. **Pasame los dos IDs.** Yo los pongo en la app (`android/app/src/main/res/values/strings.xml` y `ANUNCIOS` en
    `www/app.js`) y apago el modo prueba.
    - ✅ Bloque "Banner inferior": `ca-app-pub-7512587545135575/1404391941` (ya está en `www/app.js`).
-   - ⏳ Falta el **ID de la app** (el que tiene `~`): está en AdMob → **Apps → Recitales AR → Configuración de la app**.
-     Hasta tenerlo, la app sigue en modo prueba y muestra "Test Ad".
+   - ✅ ID de la app: `ca-app-pub-7512587545135575~1961573958` (en `strings.xml`). Modo prueba apagado.
 
 **Dispositivo de prueba (importante):**
 
@@ -75,7 +74,7 @@ Ya está puesto el mismo link de Cortes CABA (`https://cafecito.app/xibo3d`): ap
 
 ## Paso 3 — Generar el AAB firmado (en Android Studio)
 
-Lo dejo listo para firmar cuando me pases los IDs del Paso 1. Antes de entregártelo corro
+✅ Listo para firmar: IDs reales de AdMob y modo prueba apagado (revisado dentro del AAB el 2026-12-10). Antes de entregártelo corro
 `npm run release-check`, que compila la variante release con R8 y el lint de Android (si hay un error, no compila).
 
 1. 💡 **Pausá OneDrive** (ícono de la nube → **Pausar sincronización → 2 horas**). La compilación ya va a
