@@ -1,5 +1,7 @@
 # Versión 1.0 (versionCode 1) — notas para Play Console
 
+> ✅ Publicada en prueba cerrada el 2026-12-11 (versionCode 1).
+
 Primera versión publicada en Google Play. Va primero a la **prueba cerrada** (paso 7 de la
 [guía](guia-google-play.md)) y después, sin cambios o con la 1.1 de la prueba, a **Producción** (paso 8).
 

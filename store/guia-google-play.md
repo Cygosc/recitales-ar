@@ -72,7 +72,7 @@ Ya está puesto el mismo link de Cortes CABA (`https://cafecito.app/xibo3d`): ap
 
 ---
 
-## Paso 3 — Generar el AAB firmado (en Android Studio)
+## Paso 3 — Generar el AAB firmado (en Android Studio) ✅ (hecho el 2026-12-10)
 
 ✅ Listo para firmar: IDs reales de AdMob y modo prueba apagado (revisado dentro del AAB el 2026-12-10). Antes de entregártelo corro
 `npm run release-check`, que compila la variante release con R8 y el lint de Android (si hay un error, no compila).
@@ -97,7 +97,7 @@ Ya está puesto el mismo link de Cortes CABA (`https://cafecito.app/xibo3d`): ap
 
 ---
 
-## Paso 4 — Play Console: crear la app
+## Paso 4 — Play Console: crear la app ✅
 
 https://play.google.com/console → **Crear app**
 
@@ -113,7 +113,7 @@ https://play.google.com/console → **Crear app**
 
 ---
 
-## Paso 5 — Contenido de la app (Panel → "Configura tu app")
+## Paso 5 — Contenido de la app (Panel → "Configura tu app") ✅
 
 ### 5.1 Política de privacidad
 ```
@@ -188,7 +188,7 @@ app, Dispositivo u otros identificadores".
 
 ---
 
-## Paso 6 — Ficha de Play Store
+## Paso 6 — Ficha de Play Store ✅
 
 ### 6.1 Ficha principal (Crecimiento → Presencia en Play Store → Ficha de Play Store principal)
 
@@ -265,7 +265,11 @@ Si algún día cambiás de sitio, el `app-ads.txt` tiene que estar en la raíz d
 
 ---
 
-## Paso 7 — Prueba cerrada (obligatoria: 12 testers, 14 días)
+## Paso 7 — Prueba cerrada (obligatoria: 12 testers, 14 días) ⏳ en curso
+
+> ✅ Versión 1 (1.0) publicada en prueba cerrada el **2026-12-11**. Los 14 días se cuentan desde que hay 12 testers
+> con la app instalada: si llegan a 12 hoy, el Paso 8 se puede pedir desde el **2026-12-25**. Play Console muestra la
+> cuenta en **Panel → Solicitar acceso a producción**.
 
 Las cuentas personales tienen que probar cada app nueva con **al menos 12 testers durante 14 días seguidos** antes de
 poder publicarla para todos.
