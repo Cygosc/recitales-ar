@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-14",
   "resultado": "ok",
-  "recitales": 49,
-  "nuevos": 27,
-  "resumen": "Se agregaron Foo Fighters y U2 (River), Tan Biónica, María Becerra, Reik, Ha*Ash y Louis Tomlinson (Movistar Arena/Córdoba), la gira de Duki por Neuquén, Salta, Tucumán y Mendoza, Quilmes Rock 2027 (3 días) y las 9 noches del Festival de Cosquín. Se completaron las grillas por día de Cosquín Rock y Lollapalooza y se marcó agotado Tan Biónica 11/2. Sin cancelaciones ni recitales vencidos.",
-  "detalle": ""
+  "recitales": 55,
+  "nuevos": 10,
+  "resumen": "Se agregaron Trueno (Movistar Arena 6/4 y 11/4, esta última agotada), Simple Plan y All Time Low (Obras 11/5), Alejandro Sanz (Buenos Aires, Córdoba y Rosario, sin venta anunciada), Lali y Miranda! BOM en Rosario y Córdoba (20/3 agotado, 21/3 en venta) y LP en Obras (una sola fuente). Se borraron 4 recitales vencidos. Sin cancelaciones.",
+  "detalle": "Pendiente de revisar a mano: grilla por día del Festival de Jesús María 2027 (7 al 17/1, las fuentes no coinciden), Bendu Arena Mar del Plata (22 al 31/1, sin dirección confirmada) y los links de entradas de Alejandro Sanz y Lali en Rosario. Luis Miguel, Eros Ramazzotti, Xuxa y Bisbal quedan fuera por pasar de 180 días."
 }

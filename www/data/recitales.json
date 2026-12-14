@@ -1,80 +1,6 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-14",
   "recitales": [
-    {
-      "id": "airbag-2026-12-11",
-      "artista": "Airbag",
-      "generos": [
-        "rock"
-      ],
-      "inicio": "2026-12-11T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "lugar": "river",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/airbag-vuelve-a-river-cuando-y-donde-comprar-las-entradas-para-su-sexto-show/",
-      "notas": "Sexto show en River, reprogramado del 31/10."
-    },
-    {
-      "id": "dillom-2026-12-12",
-      "artista": "Dillom",
-      "generos": [
-        "trap",
-        "rock"
-      ],
-      "inicio": "2026-12-12T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "lugar": "predio-ferro",
-      "estado": "venta",
-      "entradas": [
-        {
-          "vendedor": "Enigma Tickets",
-          "url": "https://www.enigmatickets.com/"
-        }
-      ],
-      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
-      "notas": "Primera de dos fechas en Predio Ferro."
-    },
-    {
-      "id": "maria-becerra-rosario-2026-12-12",
-      "artista": "María Becerra",
-      "titulo": "Quimera Tour",
-      "generos": [
-        "pop",
-        "urbano"
-      ],
-      "inicio": "2026-12-12T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "lugar": "autodromo-rosario",
-      "estado": "proximamente",
-      "entradas": [],
-      "fuente": "https://www.lacapital.com.ar/zoom/maria-becerra-llega-rosario-el-quimera-tour-n10278588.html",
-      "notas": ""
-    },
-    {
-      "id": "dillom-2026-12-13",
-      "artista": "Dillom",
-      "generos": [
-        "trap",
-        "rock"
-      ],
-      "inicio": "2026-12-13T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "lugar": "predio-ferro",
-      "estado": "venta",
-      "entradas": [
-        {
-          "vendedor": "Enigma Tickets",
-          "url": "https://www.enigmatickets.com/"
-        }
-      ],
-      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
-      "notas": "Segunda fecha en Predio Ferro."
-    },
     {
       "id": "slayer-2026-12-14",
       "artista": "Slayer + Kreator",
@@ -677,6 +603,38 @@
       "notas": "Hora sin confirmar. Venta solo por All Access."
     },
     {
+      "id": "lp-2027-02-26",
+      "artista": "LP",
+      "generos": [
+        "indie",
+        "pop"
+      ],
+      "inicio": "2027-02-26T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "obras",
+      "estado": "proximamente",
+      "entradas": [],
+      "fuente": "https://www.ciudad.com.ar/musica/2026/11/24/lp-vuelve-a-la-argentina-en-2027-cuando-sera-el-show-y-como-comprar-las-entradas/",
+      "notas": "Una sola fuente; falta confirmar hora y venta."
+    },
+    {
+      "id": "alejandro-sanz-2027-03-09",
+      "artista": "Alejandro Sanz",
+      "titulo": "Ahora + Latinoamérica 2027",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-09T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "proximamente",
+      "entradas": [],
+      "fuente": "https://www.losandes.com.ar/espectaculos/alejandra-sanz-volvera-argentina-2027-dara-shows-tres-ciudades-n6015420",
+      "notas": "Todavía sin fecha ni precios de venta anunciados."
+    },
+    {
       "id": "ha-ash-cordoba-2027-03-11",
       "artista": "Ha*Ash",
       "titulo": "No Me Hablen de Amor",
@@ -770,6 +728,38 @@
       "precioDesde": 32500
     },
     {
+      "id": "alejandro-sanz-cordoba-2027-03-13",
+      "artista": "Alejandro Sanz",
+      "titulo": "Ahora + Latinoamérica 2027",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "estadio-kempes",
+      "estado": "proximamente",
+      "entradas": [],
+      "fuente": "https://www.losandes.com.ar/espectaculos/alejandra-sanz-volvera-argentina-2027-dara-shows-tres-ciudades-n6015420",
+      "notas": "Todavía sin fecha ni precios de venta anunciados."
+    },
+    {
+      "id": "lali-miranda-rosario-2027-03-13",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "metropolitano-rosario",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.iprofesional.com/recreo/470834-cuanto-salen-las-entradas-para-ver-a-lali-y-miranda-y-que-dias-sera-la-gira",
+      "notas": "Hora sin confirmar."
+    },
+    {
       "id": "lollapalooza-2027-03-14",
       "artista": "Lollapalooza Argentina 2027",
       "titulo": "Día 3",
@@ -829,6 +819,22 @@
       "notas": "Fecha según El Intransigente; confirmar. También Córdoba 11/3 y Rosario 12/3."
     },
     {
+      "id": "alejandro-sanz-rosario-2027-03-18",
+      "artista": "Alejandro Sanz",
+      "titulo": "Ahora + Latinoamérica 2027",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-18T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "autodromo-rosario",
+      "estado": "proximamente",
+      "entradas": [],
+      "fuente": "https://ojodeprensa.com.ar/info-general/alejandro-sanz-vuelve-a-rosario-y-tocara-en-el-autodromo-en-marzo-de-2027/",
+      "notas": "Todavía sin fecha ni precios de venta anunciados."
+    },
+    {
       "id": "duki-neuquen-2027-03-19",
       "artista": "Duki",
       "generos": [
@@ -847,6 +853,50 @@
       "entradas": [],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "lali-miranda-cordoba-2027-03-20",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-20T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "quality-arena",
+      "estado": "agotado",
+      "precioDesde": 130000,
+      "entradas": [
+        {
+          "vendedor": "Quality Center",
+          "url": "https://tickets.qualitycenter.com"
+        }
+      ],
+      "fuente": "https://eldoce.tv/show/2026/12/02/lali-y-miranda-agotaron-el-show-de-bom-en-cordoba-y-anunciaron-nueva-fecha-cuando-y-como-comprar-entradas/",
+      "notas": "Agotó en unas 4 horas. Hora sin confirmar (20 o 22 h según la fuente)."
+    },
+    {
+      "id": "lali-miranda-cordoba-2027-03-21",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-21T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "quality-arena",
+      "estado": "venta",
+      "precioDesde": 130000,
+      "entradas": [
+        {
+          "vendedor": "Quality Center",
+          "url": "https://tickets.qualitycenter.com"
+        }
+      ],
+      "fuente": "https://viapais.com.ar/cordoba/lali-miranda-cordoba-precios-entradas-comprar-nueva-fecha-quality-arena_0_VZIRKchSq5.html",
+      "notas": "Fecha agregada tras agotar la del 20/3. Hora sin confirmar."
     },
     {
       "id": "u2-2027-03-23",
@@ -993,6 +1043,50 @@
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
     {
+      "id": "trueno-2027-04-06",
+      "artista": "Trueno",
+      "titulo": "TURR4ZO",
+      "generos": [
+        "hip-hop",
+        "urbano"
+      ],
+      "inicio": "2027-04-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.mdzol.com/mdz-show/2026/12/2/trueno-agoto-su-primer-movistar-arena-y-anuncio-una-nueva-fecha-cuando-y-como-comprar-entradas-1999514.html",
+      "notas": "Segunda fecha tras agotar la primera (11/4). Hora sin confirmar."
+    },
+    {
+      "id": "trueno-2027-04-11",
+      "artista": "Trueno",
+      "titulo": "TURR4ZO",
+      "generos": [
+        "hip-hop",
+        "urbano"
+      ],
+      "inicio": "2027-04-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "agotado",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.mdzol.com/mdz-show/2026/12/2/trueno-agoto-su-primer-movistar-arena-y-anuncio-una-nueva-fecha-cuando-y-como-comprar-entradas-1999514.html",
+      "notas": "Primera fecha agotada. Hora sin confirmar."
+    },
+    {
       "id": "quilmes-rock-2027-04-16",
       "artista": "Quilmes Rock 2027",
       "titulo": "Día 1",
@@ -1104,6 +1198,28 @@
       ],
       "fuente": "https://mercado.com.ar/agenda/quilmes-rock-2027-difundio-su-grilla-por-dia-y-una-promocion-con-galicia-visa",
       "notas": "Sede y hora sin confirmar; grilla por día según Mercado."
+    },
+    {
+      "id": "simple-plan-all-time-low-2027-05-11",
+      "artista": "Simple Plan y All Time Low",
+      "generos": [
+        "punk",
+        "rock"
+      ],
+      "inicio": "2027-05-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "obras",
+      "estado": "venta",
+      "precioDesde": 125000,
+      "entradas": [
+        {
+          "vendedor": "CoolCo",
+          "url": "https://ticketing.coolco.io/tickets-ar/es/simple-plan-obr-2026"
+        }
+      ],
+      "fuente": "https://www.mdzol.com/mdz-show/2026/10/27/simple-plan-y-all-time-low-llegan-a-la-argentina-una-cumbre-del-pop-punk-en-obras-1991046.html",
+      "notas": "Venta solo por CoolCo. Hora sin confirmar (según la fuente 19 o 21 h)."
     },
     {
       "id": "duki-mendoza-2027-05-15",
