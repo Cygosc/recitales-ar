@@ -1,37 +1,6 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-16",
   "recitales": [
-    {
-      "id": "slayer-2026-12-14",
-      "artista": "Slayer + Kreator",
-      "titulo": "Reign in Blood 40 aniversario",
-      "generos": [
-        "metal"
-      ],
-      "inicio": "2026-12-14T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "lugar": "movistar-arena",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://www.ambito.com/espectaculos/slayer-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6283016",
-      "notas": "Único show en Argentina. Puertas 18 h."
-    },
-    {
-      "id": "k4os-2026-12-15",
-      "artista": "K4os",
-      "generos": [
-        "urbano"
-      ],
-      "inicio": "2026-12-15T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "lugar": "movistar-arena",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://indiehoy.com/agenda/k4os-en-movistar-arena/",
-      "notas": ""
-    },
     {
       "id": "lali-miranda-2026-12-17",
       "artista": "Lali y Miranda!",
@@ -619,6 +588,61 @@
       "notas": "Una sola fuente; falta confirmar hora y venta."
     },
     {
+      "id": "sin-bandera-2027-02-27",
+      "artista": "Sin Bandera",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-02-27T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.minutouno.com/espectaculos/sin-bandera-cierra-su-gira-internacional-buenos-aires-todos-los-detalles-n6249181",
+      "notas": "Cierre de su gira internacional. Hora y link sin confirmar."
+    },
+    {
+      "id": "ludovico-einaudi-2027-03-03",
+      "artista": "Ludovico Einaudi",
+      "generos": [
+        "clasica"
+      ],
+      "festival": false,
+      "inicio": "2027-03-03T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/ludovico-einaudi-suma-un-segundo-show-en-buenos-aires-se-presentara-en-el-movistar-arena-en-2027-3717/",
+      "notas": "Con banda completa. Segundo show en Buenos Aires (el 1/3 hace Solo Piano en el Teatro Colón). Hora y link sin confirmar."
+    },
+    {
+      "id": "maluma-cordoba-2027-03-05",
+      "artista": "Maluma",
+      "titulo": "Loco x Volver World Tour",
+      "generos": [
+        "urbano",
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-05T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "estadio-instituto",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Quality Center",
+          "url": "https://tickets.qualitycenter.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/espectaculos/maluma-anuncio-que-vuelve-a-cordoba-en-2027-y-tocara-en-instituto_612887",
+      "notas": "Hora sin confirmar."
+    },
+    {
       "id": "alejandro-sanz-2027-03-09",
       "artista": "Alejandro Sanz",
       "titulo": "Ahora + Latinoamérica 2027",
@@ -796,6 +820,28 @@
         "Ninajirachi"
       ],
       "precioDesde": 32500
+    },
+    {
+      "id": "antonio-orozco-rosario-2027-03-14",
+      "artista": "Antonio Orozco",
+      "titulo": "La Gira de Tu Vida",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-14T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "lugar": "la-segunda-arena",
+      "estado": "venta",
+      "precioDesde": 70000,
+      "entradas": [
+        {
+          "vendedor": "EntradaPlay",
+          "url": "https://entradaplay.com/ANTONIO-OROZCO/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/antonio-orozco-en-rosario/"
     },
     {
       "id": "ha-ash-2027-03-17",
@@ -1200,6 +1246,27 @@
       "notas": "Sede y hora sin confirmar; grilla por día según Mercado."
     },
     {
+      "id": "till-lindemann-2027-04-18",
+      "artista": "Till Lindemann",
+      "generos": [
+        "metal"
+      ],
+      "festival": false,
+      "inicio": "2027-04-18T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "lugar": "obras",
+      "estado": "venta",
+      "precioDesde": 95000,
+      "entradas": [
+        {
+          "vendedor": "CoolCo",
+          "url": "https://ticketing.coolco.io/tickets-ar/es/till-lindemann-obr-2027"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/till-lindemann-argentina-2027/"
+    },
+    {
       "id": "simple-plan-all-time-low-2027-05-11",
       "artista": "Simple Plan y All Time Low",
       "generos": [
@@ -1240,6 +1307,28 @@
       "entradas": [],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "milo-j-river-2027-06-05",
+      "artista": "Milo J",
+      "generos": [
+        "urbano",
+        "hip-hop"
+      ],
+      "festival": false,
+      "inicio": "2027-06-05T20:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": false,
+      "lugar": "river",
+      "estado": "proximamente",
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/milo-j-en-river/",
+      "notas": "Venta aún no abierta según Indie Hoy; una sola fuente leída."
     }
   ]
 }

@@ -83,6 +83,13 @@
       "direccion": "Junín 501",
       "ciudad": "Rosario",
       "provincia": "Santa Fe"
+    },
+    {
+      "id": "estadio-instituto",
+      "nombre": "Estadio de Instituto",
+      "direccion": "Av. Presidente Perón 3000 (Alta Córdoba)",
+      "ciudad": "Córdoba",
+      "provincia": "Córdoba"
     }
   ]
 }
