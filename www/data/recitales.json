@@ -1,22 +1,6 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-18",
   "recitales": [
-    {
-      "id": "lali-miranda-2026-12-17",
-      "artista": "Lali y Miranda!",
-      "titulo": "BOM",
-      "generos": [
-        "pop"
-      ],
-      "inicio": "2026-12-17T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "lugar": "movistar-arena",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
-      "notas": "Fechas 17, 18 y 19/12."
-    },
     {
       "id": "lali-miranda-2026-12-18",
       "artista": "Lali y Miranda!",
@@ -98,6 +82,270 @@
       "notas": "Puertas 19:30."
     },
     {
+      "id": "festival-jesus-maria-2027-01-07",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 1",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Jairo",
+        "Orellana Lucca",
+        "Marina Cornejo",
+        "Rayanos",
+        "Dos Folk",
+        "Valentina Márquez",
+        "Chama.mé"
+      ],
+      "inicio": "2027-01-07T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-08",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 2",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Lázaro Caballero",
+        "El Indio Lucio Rojas",
+        "Los Herrera",
+        "Cabales",
+        "Iván Ruiz"
+      ],
+      "inicio": "2027-01-08T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-09",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 3",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Jorge Rojas",
+        "Los Nocheros",
+        "Lucas Sugo",
+        "Jean Carlos",
+        "Wara Calpanchay",
+        "SANT2"
+      ],
+      "inicio": "2027-01-09T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-10",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 4",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Abel Pintos",
+        "Ahyre",
+        "LBC",
+        "Euge Quevedo",
+        "Dúo Amukan",
+        "Jessica Benavidez"
+      ],
+      "inicio": "2027-01-10T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-11",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 5",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Los Manseros Santiagueños",
+        "Ulises Bueno"
+      ],
+      "inicio": "2027-01-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-12",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 6",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Luciano Pereyra",
+        "Piko Frank"
+      ],
+      "inicio": "2027-01-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-13",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 7",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Los Tekis",
+        "Q' Lokura"
+      ],
+      "inicio": "2027-01-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-14",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 8",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Cazzu",
+        "Los Palmeras"
+      ],
+      "inicio": "2027-01-14T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
       "id": "rush-2027-01-15",
       "artista": "Rush",
       "titulo": "Fifty Something Tour",
@@ -117,6 +365,141 @@
       ],
       "fuente": "https://indiehoy.com/agenda/rush-argentina-2027-entradas/",
       "notas": "Hora sin confirmar (las fuentes dicen 17, 19 o 20 h). Venta por la web del Movistar Arena."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-15",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 9",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Chaqueño Palavecino",
+        "La K'onga"
+      ],
+      "inicio": "2027-01-15T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-16",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 10",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Soledad Pastorutti",
+        "Nahuel Pennisi",
+        "Paquito Ocaño",
+        "Damián Córdoba"
+      ],
+      "inicio": "2027-01-16T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "festival-jesus-maria-2027-01-17",
+      "artista": "Festival de Jesús María 2027",
+      "titulo": "Noche 11",
+      "festival": true,
+      "generos": [
+        "folklore",
+        "festival"
+      ],
+      "lineup": [
+        "Sergio Galleguillo",
+        "El Loco Amato",
+        "La Callejera",
+        "Los Trajinantes"
+      ],
+      "inicio": "2027-01-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro José Hernández",
+        "ciudad": "Jesús María",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Festival de Jesús María (oficial)",
+          "url": "https://festivaljesusmaria.com/"
+        }
+      ],
+      "fuente": "https://www.cadena3.com/noticia/camino-a-los-festivales/dia-por-dia-asi-quedo-la-grilla-del-festival-de-jesus-maria-2027_598837",
+      "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
+    },
+    {
+      "id": "el-plan-de-la-mariposa-mar-del-plata-2027-01-22",
+      "artista": "El Plan de la Mariposa",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-01-22T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Bendu Arena",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://ahoramardelplata.com.ar/espectaculos/el-verano-2027-ya-tiene-sus-grandes-recitales-bendu-arena-confirmo-una-grilla-imperdible",
+      "notas": "Entradas por Ticketek (según prensa). Hora sin confirmar."
+    },
+    {
+      "id": "ciro-y-los-persas-mar-del-plata-2027-01-23",
+      "artista": "Ciro y Los Persas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-01-23T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Bendu Arena",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://ahoramardelplata.com.ar/espectaculos/el-verano-2027-ya-tiene-sus-grandes-recitales-bendu-arena-confirmo-una-grilla-imperdible",
+      "notas": "Entradas por Ticketek (según prensa). Hora sin confirmar."
     },
     {
       "id": "festival-cosquin-2027-01-23",
@@ -139,7 +522,15 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Soledad Pastorutti",
+        "Raúl Lavié",
+        "Néstor Garnica",
+        "Campedrinos",
+        "Tabaleros",
+        "Wara Calpanchay"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-24",
@@ -162,7 +553,16 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Víctor Heredia",
+        "Juan Fuentes",
+        "Natalia Pastorutti",
+        "Yoel Hernández",
+        "Orozco-Barrientos",
+        "Los Nocheros",
+        "El Indio Lucio Rojas"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-25",
@@ -185,7 +585,16 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Canción con Todos",
+        "Guitarreros",
+        "Lucía Ceresani",
+        "Juanjo Abregú",
+        "Agustín Bernasconi",
+        "Christian Herrera",
+        "Luciano Pereyra"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-26",
@@ -208,7 +617,16 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Abel Pintos",
+        "Ahyre",
+        "Maggie Cullen",
+        "Mery Murúa",
+        "Cristian Capurelli",
+        "José Luis Aguirre",
+        "Juan Manuel Bilat"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-27",
@@ -231,7 +649,17 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Los de Imaguaré",
+        "Nahuel Pennisi",
+        "Los Alonsitos",
+        "Los Jaivas",
+        "Malena Garnica",
+        "Ceibo",
+        "Manu Estrada",
+        "Lázaro Caballero"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-28",
@@ -254,7 +682,17 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Los Tekis",
+        "Nahuel Pennisi",
+        "Zamba Quipildor",
+        "Darío Volonté",
+        "Micaela Chauque",
+        "Leandro Lovato",
+        "Bruno Arias",
+        "Paquito Ocaño"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-29",
@@ -277,7 +715,15 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Nombradores del Alba",
+        "Los 4 de Córdoba",
+        "Los Manseros Santiagueños",
+        "Yamila Cafrune",
+        "Cuti y Roberto Carabajal",
+        "Chaqueño Palavecino"
+      ]
     },
     {
       "id": "festival-cosquin-2027-01-30",
@@ -300,7 +746,31 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Peteco Carabajal",
+        "Horacio Banegas",
+        "Q' Lokura"
+      ]
+    },
+    {
+      "id": "divididos-mar-del-plata-2027-01-31",
+      "artista": "Divididos",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-01-31T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Bendu Arena",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://ahoramardelplata.com.ar/espectaculos/el-verano-2027-ya-tiene-sus-grandes-recitales-bendu-arena-confirmo-una-grilla-imperdible",
+      "notas": "Entradas por Ticketek (según prensa). Hora sin confirmar. Cierre del ciclo de verano."
     },
     {
       "id": "festival-cosquin-2027-01-31",
@@ -323,7 +793,16 @@
       "estado": "venta",
       "entradas": [],
       "fuente": "https://www.interpatagonia.com/agenda/festival-nacional-de-folklore-de-cosquin.html",
-      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil)."
+      "notas": "Del 23 al 31 de enero, desde las 22 h aprox. Grilla por noche en la web oficial del festival; entradas desde $40.000 (Perfil). Grilla por noche según prensa (radiovillamaria.com.ar, mdzol.com); algunas fuentes difieren en la noche de ciertos artistas.",
+      "lineup": [
+        "Trueno",
+        "Dúo Coplanacu",
+        "Florián",
+        "Fabricio Rodríguez",
+        "Pachi Herrera",
+        "Carafea",
+        "Radamel"
+      ]
     },
     {
       "id": "karol-g-2027-02-05",
@@ -643,6 +1122,46 @@
       "notas": "Hora sin confirmar."
     },
     {
+      "id": "fonseca-2027-03-06",
+      "artista": "Fonseca",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "gran-rex",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Teatro Gran Rex (oficial)",
+          "url": "https://teatro-granrex.com.ar/"
+        }
+      ],
+      "fuente": "https://teatro-granrex.com.ar/",
+      "notas": "Según la cartelera oficial del teatro. Hora sin confirmar."
+    },
+    {
+      "id": "los-hijos-de-los-barrios-2027-03-07",
+      "artista": "Los Hijos de los Barrios",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-03-07T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "gran-rex",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Teatro Gran Rex (oficial)",
+          "url": "https://teatro-granrex.com.ar/"
+        }
+      ],
+      "fuente": "https://teatro-granrex.com.ar/",
+      "notas": "Según la cartelera oficial del teatro. Hora sin confirmar."
+    },
+    {
       "id": "alejandro-sanz-2027-03-09",
       "artista": "Alejandro Sanz",
       "titulo": "Ahora + Latinoamérica 2027",
@@ -653,10 +1172,38 @@
       "horaConfirmada": false,
       "confirmado": true,
       "lugar": "movistar-arena",
-      "estado": "proximamente",
-      "entradas": [],
-      "fuente": "https://www.losandes.com.ar/espectaculos/alejandra-sanz-volvera-argentina-2027-dara-shows-tres-ciudades-n6015420",
-      "notas": "Todavía sin fecha ni precios de venta anunciados."
+      "estado": "agotado",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/alejandro-sanz-agoto-su-primer-show-en-buenos-aires-y-sumo-una-nueva-fecha-en-el-movistar-arena/",
+      "notas": "Agotado; se sumó función el 10/3. Venta general desde 16/12.",
+      "precioDesde": 110000
+    },
+    {
+      "id": "alejandro-sanz-2027-03-10",
+      "artista": "Alejandro Sanz",
+      "titulo": "¿Y Ahora Qué +?",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-10T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "precioDesde": 110000,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/alejandro-sanz-agoto-su-primer-show-en-buenos-aires-y-sumo-una-nueva-fecha-en-el-movistar-arena/",
+      "notas": "Segunda función tras agotar el 9/3 (también a24.com). Hora sin confirmar; una agenda lo marca agotado."
     },
     {
       "id": "ha-ash-cordoba-2027-03-11",
@@ -712,6 +1259,21 @@
         "Boys Noize"
       ],
       "precioDesde": 32500
+    },
+    {
+      "id": "ha-ash-rosario-2027-03-12",
+      "artista": "Ha*Ash",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-12T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": false,
+      "lugar": "metropolitano-rosario",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://11noticias.com/rosario/ha-ash-vuelve-a-rosario-despues-de-nueve-anos-donde-comprar-entradas_52311",
+      "notas": "Vuelve a Rosario tras nueve años; entradas en Turbo Entrada, Mitre 737 y boletería del Metropolitano (según Rosario3)."
     },
     {
       "id": "lollapalooza-2027-03-13",
@@ -896,7 +1458,12 @@
         "provincia": "Neuquén"
       },
       "estado": "venta",
-      "entradas": [],
+      "entradas": [
+        {
+          "vendedor": "Duki (oficial)",
+          "url": "https://duki.com.ar/"
+        }
+      ],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
@@ -1064,7 +1631,12 @@
         "provincia": "Salta"
       },
       "estado": "venta",
-      "entradas": [],
+      "entradas": [
+        {
+          "vendedor": "Duki (oficial)",
+          "url": "https://duki.com.ar/"
+        }
+      ],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
@@ -1084,7 +1656,12 @@
         "provincia": "Tucumán"
       },
       "estado": "venta",
-      "entradas": [],
+      "entradas": [
+        {
+          "vendedor": "Duki (oficial)",
+          "url": "https://duki.com.ar/"
+        }
+      ],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
@@ -1304,7 +1881,12 @@
         "provincia": "Mendoza"
       },
       "estado": "venta",
-      "entradas": [],
+      "entradas": [
+        {
+          "vendedor": "Duki (oficial)",
+          "url": "https://duki.com.ar/"
+        }
+      ],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },

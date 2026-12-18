@@ -90,6 +90,13 @@
       "direccion": "Av. Presidente Perón 3000 (Alta Córdoba)",
       "ciudad": "Córdoba",
       "provincia": "Córdoba"
+    },
+    {
+      "id": "gran-rex",
+      "nombre": "Teatro Gran Rex",
+      "direccion": "Av. Corrientes 857",
+      "ciudad": "Ciudad de Buenos Aires",
+      "provincia": "CABA"
     }
   ]
 }

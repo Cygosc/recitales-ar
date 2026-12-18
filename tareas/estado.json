@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-18",
   "resultado": "ok",
-  "recitales": 59,
-  "nuevos": 6,
-  "resumen": "Se agregaron Till Lindemann (Obras 18/4), Antonio Orozco (Rosario 14/3), Maluma (Córdoba 5/3, Estadio de Instituto), Milo J (River 5/6, venta aún no abierta), Ludovico Einaudi (Movistar Arena 3/3) y Sin Bandera (Movistar Arena 27/2). Se borraron 2 recitales vencidos. Sin cancelaciones.",
-  "detalle": "Pendiente de revisar a mano: Einaudi y Sin Bandera (una sola fuente, sin hora ni link de entradas), Milo J (una sola fuente, venta no abierta), grilla por día de Cosquín Rock, Lollapalooza, Festival de Cosquín y Jesús María (las búsquedas no dieron grilla diaria confiable), un posible cuarto show de U2 el 29/3 (no confirmado) y otros candidatos sin verificar: Deny (Obras 20/2), Kase.O (7/5), Alexis y Fido (Gran Rex 21/3), Pedro Capó (Córdoba 17/4), Reik Mendoza. Luis Miguel (dic 2027) queda fuera por pasar de 180 días."
+  "recitales": 76,
+  "nuevos": 18,
+  "resumen": "Se agregaron Alejandro Sanz (Movistar Arena 10/3, segunda fecha; la del 9/3 pasa a agotado), Ha*Ash en Rosario (12/3), 3 fechas de verano en Bendu Arena (Mar del Plata), Fonseca y Los Hijos de los Barrios (Gran Rex) y las 11 noches del Festival de Jesús María. Se cargó la grilla por noche del Festival de Cosquín y el link oficial de entradas de Duki. Se borró 1 recital vencido. Sin cancelaciones.",
+  "detalle": "WebFetch devolvió 403 en quehacemos.com.ar y ahoramardelplata.com.ar; se siguió con WebSearch. Pendiente de revisar a mano: horas de los shows nuevos, links de entradas de Ha*Ash y Bendu Arena (Ticketek), grilla de Cosquín/Jesús María (las fuentes difieren en algunas noches), segunda fecha de María Becerra (7/2, fuentes contradictorias), Paralamas en Rosario (25 o 26/3), C Art Media (Social Distortion 19-20/2, Motionless in White 3/3, Peter Hook 13/3, Lola Young 15/3, Kasabian 23/3), Deny (Obras 20/2) y Ricky Martin en Córdoba, no cargados por falta de dirección o fecha confiable. Slipknot (Huracán 8/9) y Luis Miguel (dic 2027) quedan fuera por pasar de 180 días."
 }
