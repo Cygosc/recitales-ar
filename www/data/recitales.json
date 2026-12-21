@@ -1,86 +1,6 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "recitales": [
-    {
-      "id": "lali-miranda-2026-12-18",
-      "artista": "Lali y Miranda!",
-      "titulo": "BOM",
-      "generos": [
-        "pop"
-      ],
-      "inicio": "2026-12-18T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "lugar": "movistar-arena",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
-      "notas": "Fechas 17, 18 y 19/12."
-    },
-    {
-      "id": "saramalacara-2026-12-18",
-      "artista": "Saramalacara",
-      "generos": [
-        "urbano",
-        "pop"
-      ],
-      "inicio": "2026-12-18T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "lugar": "obras",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://indiehoy.com/agenda/saramalacara-en-obras/",
-      "notas": ""
-    },
-    {
-      "id": "lali-miranda-2026-12-19",
-      "artista": "Lali y Miranda!",
-      "titulo": "BOM",
-      "generos": [
-        "pop"
-      ],
-      "inicio": "2026-12-19T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "lugar": "movistar-arena",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
-      "notas": "Fechas 17, 18 y 19/12."
-    },
-    {
-      "id": "camionero-2026-12-19",
-      "artista": "Camionero",
-      "generos": [
-        "rock"
-      ],
-      "inicio": "2026-12-19T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "lugar": "predio-ferro",
-      "estado": "venta",
-      "entradas": [],
-      "fuente": "https://indiehoy.com/agenda/camionero-en-ferro/",
-      "notas": ""
-    },
-    {
-      "id": "dios-salve-a-la-reina-rosario-2026-12-19",
-      "artista": "Dios Salve a la Reina",
-      "generos": [
-        "rock",
-        "tributo"
-      ],
-      "inicio": "2026-12-19T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": false,
-      "lugar": "la-segunda-arena",
-      "estado": "venta",
-      "precioDesde": 40000,
-      "entradas": [],
-      "fuente": "https://indiehoy.com/agenda/dios-salve-a-la-reina-en-rosario/",
-      "notas": "Puertas 19:30."
-    },
     {
       "id": "festival-jesus-maria-2027-01-07",
       "artista": "Festival de Jesús María 2027",
@@ -431,6 +351,27 @@
       "notas": "61ª edición, del 7 al 17 de enero. Grilla según Cadena 3, La Nación y El Tribuno; entradas por Paseshow según prensa. Hora sin confirmar."
     },
     {
+      "id": "el-mato-a-un-policia-motorizado-mar-del-plata-2027-01-16",
+      "artista": "El Mató a un Policía Motorizado",
+      "generos": [
+        "rock",
+        "indie"
+      ],
+      "festival": false,
+      "inicio": "2027-01-16T21:00:00-03:00",
+      "horaConfirmada": false,
+      "entradas": [],
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Bendu Arena",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "fuente": "https://www.eventworld.com/mar-del-plata/concerts",
+      "notas": "Una sola fuente (agregador). Hora y link de venta sin confirmar."
+    },
+    {
       "id": "festival-jesus-maria-2027-01-17",
       "artista": "Festival de Jesús María 2027",
       "titulo": "Noche 11",
@@ -563,6 +504,26 @@
         "Los Nocheros",
         "El Indio Lucio Rojas"
       ]
+    },
+    {
+      "id": "la-konga-la-delio-valdez-mar-del-plata-2027-01-25",
+      "artista": "La K'onga y La Delio Valdez",
+      "generos": [
+        "cumbia"
+      ],
+      "festival": false,
+      "inicio": "2027-01-25T21:00:00-03:00",
+      "horaConfirmada": false,
+      "entradas": [],
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Bendu Arena",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "fuente": "https://www.eventworld.com/mar-del-plata/concerts",
+      "notas": "Ciclo de verano de Bendu Arena (entradas por Ticketek según lacapitalmdp.com). Hora sin confirmar."
     },
     {
       "id": "festival-cosquin-2027-01-25",
@@ -1346,6 +1307,25 @@
       "notas": "Hora sin confirmar."
     },
     {
+      "id": "el-kanka-2027-03-13",
+      "artista": "El Kanka",
+      "titulo": "La calma",
+      "generos": [
+        "pop",
+        "folklore"
+      ],
+      "festival": false,
+      "inicio": "2027-03-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "entradas": [],
+      "confirmado": false,
+      "lugar": "gran-rex",
+      "estado": "venta",
+      "precioDesde": 57000,
+      "fuente": "https://indiehoy.com/recitales/el-kanka-regresa-a-argentina-fecha-lugar-y-entradas/",
+      "notas": "Primera vez en el Gran Rex. Una sola fuente (indiehoy). Hora y link de venta sin confirmar."
+    },
+    {
       "id": "lollapalooza-2027-03-14",
       "artista": "Lollapalooza Argentina 2027",
       "titulo": "Día 3",
@@ -1468,6 +1448,29 @@
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
     {
+      "id": "la-oreja-de-van-gogh-2027-03-19",
+      "artista": "La Oreja de Van Gogh",
+      "titulo": "Tantas cosas que contar",
+      "generos": [
+        "pop",
+        "rock"
+      ],
+      "festival": false,
+      "inicio": "2027-03-19T21:00:00-03:00",
+      "horaConfirmada": false,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "agotado",
+      "fuente": "https://www.ambito.com/espectaculos/la-oreja-van-gogh-vuelve-argentina-el-regreso-amaia-montero-como-y-donde-comprar-las-entradas-n6307476",
+      "notas": "Vuelve con Amaia Montero. Primera fecha agotada (lacapitalmdp.com). Hora sin confirmar."
+    },
+    {
       "id": "lali-miranda-cordoba-2027-03-20",
       "artista": "Lali y Miranda!",
       "titulo": "BOM",
@@ -1488,6 +1491,29 @@
       ],
       "fuente": "https://eldoce.tv/show/2026/12/02/lali-y-miranda-agotaron-el-show-de-bom-en-cordoba-y-anunciaron-nueva-fecha-cuando-y-como-comprar-entradas/",
       "notas": "Agotó en unas 4 horas. Hora sin confirmar (20 o 22 h según la fuente)."
+    },
+    {
+      "id": "la-oreja-de-van-gogh-2027-03-20",
+      "artista": "La Oreja de Van Gogh",
+      "titulo": "Tantas cosas que contar",
+      "generos": [
+        "pop",
+        "rock"
+      ],
+      "festival": false,
+      "inicio": "2027-03-20T21:00:00-03:00",
+      "horaConfirmada": false,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "fuente": "https://www.lacapitalmdp.com/la-oreja-de-van-gogh-agoto-una-fecha-en-buenos-aires-y-anuncio-otro-show/",
+      "notas": "Segunda fecha tras agotar el 19/3. Hora sin confirmar; verificar disponibilidad."
     },
     {
       "id": "lali-miranda-cordoba-2027-03-21",
@@ -1639,6 +1665,26 @@
       ],
       "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "no-te-va-gustar-mar-del-plata-2027-04-03",
+      "artista": "No Te Va Gustar",
+      "generos": [
+        "rock"
+      ],
+      "festival": false,
+      "inicio": "2027-04-03T21:00:00-03:00",
+      "horaConfirmada": false,
+      "entradas": [],
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Arena Mar del Plata",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "fuente": "https://www.lacapitalmdp.com/del-rock-al-pop-la-agenda-de-shows-que-prepara-el-arena-mardel-plata/",
+      "notas": "Una sola fuente. Hora y link de venta sin confirmar."
     },
     {
       "id": "duki-tucuman-2027-04-04",

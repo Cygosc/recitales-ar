@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-21",
   "resultado": "ok",
-  "recitales": 76,
-  "nuevos": 18,
-  "resumen": "Se agregaron Alejandro Sanz (Movistar Arena 10/3, segunda fecha; la del 9/3 pasa a agotado), Ha*Ash en Rosario (12/3), 3 fechas de verano en Bendu Arena (Mar del Plata), Fonseca y Los Hijos de los Barrios (Gran Rex) y las 11 noches del Festival de Jesús María. Se cargó la grilla por noche del Festival de Cosquín y el link oficial de entradas de Duki. Se borró 1 recital vencido. Sin cancelaciones.",
-  "detalle": "WebFetch devolvió 403 en quehacemos.com.ar y ahoramardelplata.com.ar; se siguió con WebSearch. Pendiente de revisar a mano: horas de los shows nuevos, links de entradas de Ha*Ash y Bendu Arena (Ticketek), grilla de Cosquín/Jesús María (las fuentes difieren en algunas noches), segunda fecha de María Becerra (7/2, fuentes contradictorias), Paralamas en Rosario (25 o 26/3), C Art Media (Social Distortion 19-20/2, Motionless in White 3/3, Peter Hook 13/3, Lola Young 15/3, Kasabian 23/3), Deny (Obras 20/2) y Ricky Martin en Córdoba, no cargados por falta de dirección o fecha confiable. Slipknot (Huracán 8/9) y Luis Miguel (dic 2027) quedan fuera por pasar de 180 días."
+  "recitales": 77,
+  "nuevos": 6,
+  "resumen": "Se agregaron La Oreja de Van Gogh en Movistar Arena (19/3 agotado y 20/3), El Kanka en el Gran Rex (13/3), El Mató a un Policía Motorizado (16/1) y La K'onga con La Delio Valdez (25/1) en Bendu Arena, y No Te Va Gustar en el Arena de Mar del Plata (3/4). Se borraron 5 recitales vencidos. Sin cancelaciones nuevas.",
+  "detalle": "Pendiente de revisar a mano: hora y link de entradas de los 6 shows nuevos (varios con una sola fuente); fecha de La Oreja de Van Gogh (algunas fuentes mencionan 19, 20 y 21/3); Cuarteto de Nos en Neuquén (fecha exacta no confirmada, no cargado); Dillom en Bendu Arena (fecha no confirmada); Cosquín Rock y Lollapalooza sin horarios oficiales aún. Harry Styles no toca en Argentina en 2027. Sin horas confirmadas en la mayoría de los recitales ya cargados; no se pudo verificar cada uno en esta corrida."
 }
