@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "recitales": [
     {
       "id": "festival-jesus-maria-2027-01-07",
@@ -802,7 +802,7 @@
         }
       ],
       "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/cosquin-rock-2027-divididos-wos-babasonicos-los-fabulosos-cadillacs-y-mas-asi-es-la-grilla-dia-por-dia-6057/",
-      "notas": "Grilla por día según Crónica (lista parcial); el resto está en cosquinrock.net.",
+      "notas": "Grilla por día según Crónica (lista casi completa, sin algunos artistas locales); el resto está en cosquinrock.net.",
       "lineup": [
         "Divididos",
         "Ciro y Los Persas",
@@ -826,7 +826,16 @@
         "El Zar",
         "Marilina Bertoldi",
         "Richie Hawtin",
-        "Camionero"
+        "Mariano Mellino",
+        "Nick Curly",
+        "Siloé",
+        "Un Poco de Ruido",
+        "Camionero",
+        "Najles",
+        "Reybruja",
+        "Kat Riggins",
+        "Gente Negra",
+        "The Ginger Hearts"
       ]
     },
     {
@@ -872,7 +881,7 @@
         }
       ],
       "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/cosquin-rock-2027-divididos-wos-babasonicos-los-fabulosos-cadillacs-y-mas-asi-es-la-grilla-dia-por-dia-6057/",
-      "notas": "Grilla por día según Crónica (lista parcial); el resto está en cosquinrock.net.",
+      "notas": "Grilla por día según Crónica (lista casi completa, sin algunos artistas locales); el resto está en cosquinrock.net.",
       "lineup": [
         "Los Fabulosos Cadillacs",
         "Babasónicos",
@@ -884,16 +893,25 @@
         "Catupecu Machu",
         "Kapanga",
         "La Kermesse Redonda",
+        "Marilina Bertoldi",
         "Peces Raros",
         "Q'Lokura",
-        "Marilina Bertoldi",
         "Jack Johnson",
         "Gustavo Cordera",
         "Nonpalidece",
         "La Chancha Muda",
-        "La Cumbia Rock",
+        "La Cumbias Rock",
         "El Plan de la Mariposa",
-        "Silvestre y La Naranja"
+        "Silvestre y La Naranja",
+        "Los Besos",
+        "Pizza",
+        "Perras on the Beach",
+        "Wayra Iglesias",
+        "Winona Riders",
+        "2 Minutos",
+        "Juan Ingaramo",
+        "La H No Murió",
+        "Salas Velatorias"
       ]
     },
     {
@@ -1044,6 +1062,48 @@
       "notas": "Cierre de su gira internacional. Hora y link sin confirmar."
     },
     {
+      "id": "lali-miranda-2027-03-01",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-01T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "agotado",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.ambito.com/espectaculos/furor-bom-el-proyecto-musical-lali-y-miranda-suma-tres-nuevas-fechas-buenos-aires-n6358167",
+      "notas": "Agotado. Hora sin confirmar."
+    },
+    {
+      "id": "lali-miranda-2027-03-02",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-02T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "agotado",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.ambito.com/espectaculos/furor-bom-el-proyecto-musical-lali-y-miranda-suma-tres-nuevas-fechas-buenos-aires-n6358167",
+      "notas": "Agotado. Hora sin confirmar."
+    },
+    {
       "id": "ludovico-einaudi-2027-03-03",
       "artista": "Ludovico Einaudi",
       "generos": [
@@ -1083,6 +1143,27 @@
       "notas": "Hora sin confirmar."
     },
     {
+      "id": "lali-miranda-2027-03-05",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-05T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.ambito.com/espectaculos/furor-bom-el-proyecto-musical-lali-y-miranda-suma-tres-nuevas-fechas-buenos-aires-n6358167",
+      "notas": "Fecha sumada tras agotar el 1 y 2 de marzo. Hora sin confirmar."
+    },
+    {
       "id": "fonseca-2027-03-06",
       "artista": "Fonseca",
       "generos": [
@@ -1103,6 +1184,27 @@
       "notas": "Según la cartelera oficial del teatro. Hora sin confirmar."
     },
     {
+      "id": "lali-miranda-2027-03-06",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.ambito.com/espectaculos/furor-bom-el-proyecto-musical-lali-y-miranda-suma-tres-nuevas-fechas-buenos-aires-n6358167",
+      "notas": "Fecha sumada tras agotar el 1 y 2 de marzo. Hora sin confirmar."
+    },
+    {
       "id": "los-hijos-de-los-barrios-2027-03-07",
       "artista": "Los Hijos de los Barrios",
       "generos": [
@@ -1121,6 +1223,27 @@
       ],
       "fuente": "https://teatro-granrex.com.ar/",
       "notas": "Según la cartelera oficial del teatro. Hora sin confirmar."
+    },
+    {
+      "id": "lali-miranda-2027-03-07",
+      "artista": "Lali y Miranda!",
+      "titulo": "BOM",
+      "generos": [
+        "pop"
+      ],
+      "inicio": "2027-03-07T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.ambito.com/espectaculos/furor-bom-el-proyecto-musical-lali-y-miranda-suma-tres-nuevas-fechas-buenos-aires-n6358167",
+      "notas": "Fecha sumada tras agotar el 1 y 2 de marzo. Hora sin confirmar."
     },
     {
       "id": "alejandro-sanz-2027-03-09",
@@ -1937,6 +2060,142 @@
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
     {
+      "id": "el-cuarteto-de-nos-2027-05-22",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-05-22T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-mar-del-plata-2027-05-28",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-05-28T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Arena Mar del Plata",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-bahia-blanca-2027-05-29",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-05-29T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Club Estudiantes",
+        "ciudad": "Bahía Blanca",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-neuquen-2027-05-30",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-05-30T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Estadio Parque Central",
+        "ciudad": "Neuquén",
+        "provincia": "Neuquén"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-san-luis-2027-06-01",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-06-01T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Cine Teatro San Luis",
+        "ciudad": "San Luis",
+        "provincia": "San Luis"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-mendoza-2027-06-03",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-06-03T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Arena Maipú",
+        "ciudad": "Maipú",
+        "provincia": "Mendoza"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-cordoba-2027-06-04",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-06-04T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Plaza de la Música",
+        "ciudad": "Córdoba",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
       "id": "milo-j-river-2027-06-05",
       "artista": "Milo J",
       "generos": [
@@ -1957,6 +2216,46 @@
       ],
       "fuente": "https://indiehoy.com/agenda/milo-j-en-river/",
       "notas": "Venta aún no abierta según Indie Hoy; una sola fuente leída."
+    },
+    {
+      "id": "el-cuarteto-de-nos-tucuman-2027-06-05",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-06-05T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Palacio de los Deportes",
+        "ciudad": "San Miguel de Tucumán",
+        "provincia": "Tucumán"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
+    },
+    {
+      "id": "el-cuarteto-de-nos-catamarca-2027-06-06",
+      "artista": "El Cuarteto de Nos",
+      "titulo": "Tour Puertas",
+      "generos": [
+        "rock"
+      ],
+      "inicio": "2027-06-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "Club Deportivo Américo Tesorieri",
+        "ciudad": "San Fernando del Valle de Catamarca",
+        "provincia": "Catamarca"
+      },
+      "estado": "venta",
+      "entradas": [],
+      "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
+      "notas": "Tramo final del Tour Puertas. Una sola fuente. Hora y link de venta sin confirmar (según la nota, MK2 y EntradaWeb en Tucumán)."
     }
   ]
 }

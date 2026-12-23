@@ -1,8 +1,1 @@
-{
-  "fecha": "2026-12-21",
-  "resultado": "ok",
-  "recitales": 77,
-  "nuevos": 6,
-  "resumen": "Se agregaron La Oreja de Van Gogh en Movistar Arena (19/3 agotado y 20/3), El Kanka en el Gran Rex (13/3), El Mató a un Policía Motorizado (16/1) y La K'onga con La Delio Valdez (25/1) en Bendu Arena, y No Te Va Gustar en el Arena de Mar del Plata (3/4). Se borraron 5 recitales vencidos. Sin cancelaciones nuevas.",
-  "detalle": "Pendiente de revisar a mano: hora y link de entradas de los 6 shows nuevos (varios con una sola fuente); fecha de La Oreja de Van Gogh (algunas fuentes mencionan 19, 20 y 21/3); Cuarteto de Nos en Neuquén (fecha exacta no confirmada, no cargado); Dillom en Bendu Arena (fecha no confirmada); Cosquín Rock y Lollapalooza sin horarios oficiales aún. Harry Styles no toca en Argentina en 2027. Sin horas confirmadas en la mayoría de los recitales ya cargados; no se pudo verificar cada uno en esta corrida."
-}
+{"fecha": "2026-12-23", "resultado": "ok", "recitales": 91, "nuevos": 14, "resumen": "Se agregaron 5 fechas de Lali y Miranda! (BOM) en Movistar Arena (1 y 2 de marzo agotadas, 5, 6 y 7 sumadas) y 9 fechas del tramo final del Tour Puertas de El Cuarteto de Nos (22/5 al 6/6, varias provincias). Se completaron las grillas por día de Cosquín Rock 2027. El resto de los datos se confirmó sin cambios.", "detalle": ""}
