@@ -57,7 +57,14 @@ jobs:
             fi
           elif [ "$resultado" = "ok" ]; then
             asunto="Recitales AR: actualización del $fecha terminó bien"
-            cuerpo="La actualización de recitales del $fecha terminó bien ($eventos recitales cargados)."
+            sinlink=$(jq -r '[.recitales[] | select((.entradas // []) == [] and .estado != "gratis" and .estado != "cancelado")] | length' www/data/recitales.json 2>/dev/null || echo "?")
+            lista=$(jq -r '.recitales[] | select((.entradas // []) == [] and .estado != "gratis" and .estado != "cancelado") | "- \(.artista) (\(.inicio[0:10]))"' www/data/recitales.json 2>/dev/null || true)
+            cuerpo="La actualización de recitales del $fecha terminó bien ($eventos recitales cargados).
+
+          $resumen
+
+          Sin link de entradas: $sinlink
+          $lista"
           else
             asunto="Recitales AR: ERROR en la actualización del ${fecha:-$hoy}"
             cuerpo="La actualización de recitales del ${fecha:-$hoy} terminó con error.

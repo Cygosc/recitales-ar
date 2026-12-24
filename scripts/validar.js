@@ -66,4 +66,14 @@ if (errores.length) {
   console.error(`Datos con ${errores.length} problema(s):\n- ` + errores.join("\n- "));
   process.exit(1);
 }
+// Avisos: no frenan la publicación, pero la tarea programada tiene que intentar resolverlos.
+const nombre = (r) => `${r.artista} (${r.inicio.slice(0, 10)})`;
+const vigentes = re.recitales.filter((r) => !["gratis", "cancelado"].includes(r.estado));
+const sinLink = vigentes.filter((r) => !(r.entradas || []).length);
+const ventaSinLink = sinLink.filter((r) => (r.estado || "venta") === "venta");
+const portada = vigentes.filter((r) => (r.entradas || []).some((e) => /^https:\/\/[^/]+\/?$/.test(e.url)));
+const avisar = (titulo, lista) => { if (lista.length) console.log(`AVISO: ${lista.length} ${titulo}:\n- ` + lista.map(nombre).join("\n- ")); };
+avisar("sin link de entradas", sinLink);
+avisar('"a la venta" pero sin link', ventaSinLink);
+avisar("con link a una portada y no a la página del show", portada);
 console.log(`Datos OK: ${re.recitales.length} recitales, ${lu.lugares.length} lugares (actualizado ${re.actualizado}).`);

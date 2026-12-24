@@ -291,6 +291,7 @@ function dibujarEstado() {
 // ===================== Detalle =====================
 let abierto = null;
 const mapsUrl = (r) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([r.lugarNombre, r.direccion, r.ciudad, r.provincia, "Argentina"].filter(Boolean).join(", "))}`;
+const buscarUrl = (r) => `https://www.google.com/search?q=${encodeURIComponent(["entradas", r.artista, r.lugarNombre === "Lugar a confirmar" ? "" : r.lugarNombre, r.ciudad, r.inicio.getFullYear()].filter(Boolean).join(" "))}`;
 function calendarioUrl(r) {
   const f = (t) => new Date(t).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   const p = new URLSearchParams({
@@ -312,7 +313,13 @@ function abrirDetalle(id) {
   const entradas = r.entradas.length
     ? `<div class="entradas">${r.entradas.map((e, i) =>
         `<button type="button" class="btn-entrada" data-entrada="${i}"><span>🎟️ ${esc(e.vendedor)}</span><span>Ir ›</span></button>`).join("")}</div>`
-    : `<p class="sin-entradas">${r.estado === "gratis" ? "Entrada libre y gratuita." : "Todavía no tenemos el link de venta. Mirá la fuente de la información."}</p>`;
+    : r.estado === "gratis" ? `<p class="sin-entradas">Entrada libre y gratuita.</p>`
+    : r.estado === "cancelado" ? `<p class="sin-entradas">El recital fue cancelado.</p>`
+    : `<p class="sin-entradas">Todavía no tenemos el link oficial de venta. Podés buscarlo o mirar dónde se anunció. Evitá la reventa.</p>
+      <div class="entradas-alt">
+        <button type="button" data-accion="buscar">🔎 Buscar entradas</button>
+        <button type="button" data-accion="fuente">📰 Ver la fuente</button>
+      </div>`;
   const lineup = r.lineup.length
     ? `<p class="det-titulo">Grilla · tocá un artista para seguirlo</p><div class="grilla">${r.lineup.map((n) =>
         `<button type="button" data-seguir="${esc(n)}" class="${sigoA(claveArtista(n)) ? "activo" : ""}">${sigoA(claveArtista(n)) ? "⭐ " : ""}${esc(n)}</button>`).join("")}</div>` : "";
@@ -358,6 +365,8 @@ $("#det-contenido").addEventListener("click", (e) => {
   const accion = b.dataset.accion;
   if (accion === "seguir") { seguir(r.artista); abrirDetalle(r.id); }
   else if (accion === "agendar") { agendar(r); abrirDetalle(r.id); }
+  else if (accion === "buscar") abrirAfuera(buscarUrl(r));
+  else if (accion === "fuente") abrirAfuera(r.fuente);
   else if (accion === "mapa") abrirAfuera(mapsUrl(r));
   else if (accion === "calendario") abrirAfuera(calendarioUrl(r));
   else if (accion === "compartir") abrirCompartir(compartibleRecital(r));

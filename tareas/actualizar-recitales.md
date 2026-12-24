@@ -58,8 +58,14 @@ JSON válido, UTF-8, indentado con 2 espacios. Raíz: `{"actualizado": "AAAA-MM-
   cada día y aclaralo en `notas`). Los usuarios que siguen a un artista de la grilla reciben el aviso.
 - `entradas`: **solo links reales de venta** que hayas visto (ticketera oficial: All Access, Ticketek, Ticketportal,
   Enigma, Passline, Plateanet, EntradaUno, Autoentrada, Tu Entrada, Alpogo, Livepass, TuEntrada, Eventbrite, la web
-  oficial del festival o de la sala). Preferí el link a la página del evento; si solo tenés la home de la ticketera,
-  usala. Nunca reventa (Viagogo, StubHub, etc.). Si no hay link, dejá `[]`.
+  oficial del festival o de la sala). En este orden: 1) la **página del show** en la ticketera o la sala; 2) si no la
+  encontrás pero sabés **quién vende** (lo dice una nota o es la ticketera oficial de la sala), la home de ese
+  vendedor; 3) `[]` solo si no se sabe quién vende. Si en `notas` nombrás a un vendedor, su link tiene que estar en
+  `entradas`. Todas las fechas de un artista en la misma sala llevan link. Nunca reventa ni agregadores (Viagogo,
+  StubHub, Eventworld, etc.): tampoco sirven como única fuente de un recital. No adivines direcciones: varias
+  ticketeras responden "200" aunque el evento no exista, así que mirá que la página muestre el artista y la fecha.
+- `estado`: poné `venta` **solo si viste la venta abierta** (en la ticketera, la sala o una nota que lo diga). Si no
+  hay link ni venta confirmada, va `proximamente`.
 - `precioDesde`: entero en pesos, la entrada más barata publicada por la ticketera (sin cargo de servicio). Si no lo
   viste, no lo pongas.
 - `confirmado: true` con 2 o más fuentes, o una fuente oficial (artista, productora, sala o ticketera).
@@ -86,6 +92,17 @@ JSON válido, UTF-8, indentado con 2 espacios. Raíz: `{"actualizado": "AAAA-MM-
    (DF Entertainment, Fénix, Popart, T4F/Move Concerts, 300), y diarios (La Nación, Clarín, Infobae, Página/12,
    La Voz, La Capital, Los Andes, La Gaceta). Si WebFetch no puede abrir un sitio, seguí con WebSearch y anotalo
    en el resumen.
+   **Links de entradas (obligatorio en cada corrida):** repasá uno por uno los recitales con `entradas: []` y los que
+   llevan a una portada, y buscá la página del show. Dónde está cada una:
+   - Movistar Arena: `movistararena.com.ar/shows` → `/show/<código>` (una sola página por artista, para todas sus fechas).
+   - Córdoba (Quality Arena/Espacio, Instituto): `qualitycenter.com` → `/shows/<artista>/`.
+   - River, Hipódromo, Kempes, gira de Duki: `allaccess.com.ar/event/<artista>`.
+   - Rosario (Metropolitano, Autódromo): `turboentrada.com`. Obras: `ticketing.coolco.io/tickets-ar/es/...`.
+   - Mar del Plata (Bendu Arena) y Arena Maipú: `ticketek.com.ar/<artista>/<sala>`; `bendu.com.ar` lista los links.
+   - Gran Rex: `teatro-granrex.com.ar/<artista>-tgr`. Cosquín Rock y Plaza de la Música: `edenentradas.com/event/...`.
+   - Cosquín Folklore: `ventas.autoentrada.com`. Jesús María: `paseshow.com.ar`. Quilmes Rock: `enigmatickets.com`.
+   Si la página muestra otra fecha, hora o sala, corregí el recital: manda la ticketera oficial. No cambies un link a
+   la página de un show por una portada.
 3. Actualizá `recitales.json`: agregá los nuevos, corregí fechas, horas, estados (agotado, reprogramado, cancelado),
    links y precios, y borrá los que ya pasaron (fecha anterior a hoy). Un recital **cancelado** dejalo con
    `estado: "cancelado"` hasta que pase la fecha (así quien lo tenía agendado se entera); uno **reprogramado** se
@@ -94,6 +111,7 @@ JSON válido, UTF-8, indentado con 2 espacios. Raíz: `{"actualizado": "AAAA-MM-
    de fuente real que hayas visto. No cargues shows de más de 180 días en el futuro.
 4. Si aparece un lugar nuevo, agregalo a `lugares.json` con dirección, ciudad y provincia.
 5. Validá: `node scripts/validar.js`. Si da errores, corregilos y volvé a validar hasta que diga "Datos OK".
+   También lista **avisos** (recitales sin link o con link a una portada): intentá resolverlos; no frenan la publicación.
 6. Escribí el resultado en `tareas/estado.json` (JSON válido, UTF-8). Con este archivo una acción de GitHub le
    manda un mail al dueño de la app, así que tiene que quedar escrito y subido **siempre**, también si algo falló:
    ```json
@@ -104,6 +122,7 @@ JSON válido, UTF-8, indentado con 2 espacios. Raíz: `{"actualizado": "AAAA-MM-
    - `resultado`: `"ok"` si se completaron todos los pasos; `"error"` si alguno falló (JSON inválido que no pudiste
      arreglar, ninguna búsqueda funcionó, no se pudo leer un archivo). Que WebFetch no abra un sitio no es un error si
      igual pudiste actualizar con WebSearch.
+   - El mail agrega solo cuántos recitales quedaron sin link y cuáles son: no hace falta que los listes.
    - `resumen`: dos o tres frases con lo que cambió (artistas agregados, cancelaciones, agotados).
    - `detalle`: vacío si salió bien; si falló, el paso que falló, el comando y el mensaje de error completo.
    - Si hubo error y los datos quedaron rotos, volvelos a como estaban

@@ -178,6 +178,9 @@ footer { margin-top: 24px; display: grid; gap: 10px; }
   background: var(--degradado); color: #fff; font-weight: 800; text-align: left;
 }
 .sin-entradas { font-size: 14px; color: var(--suave); margin: 0; }
+.entradas-alt { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.entradas-alt button { border: 0; background: var(--degradado); color: #fff; border-radius: 12px; padding: 12px 8px; font-weight: 800; font-size: 14px; }
+.entradas-alt button + button { background: var(--chip); color: inherit; }
 .det-botones { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
 .det-botones button {
   border: 1px solid var(--borde); background: var(--tarjeta); border-radius: 12px; padding: 11px 8px; font-weight: 700; font-size: 14px;
