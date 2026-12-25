@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-25",
   "recitales": [
     {
       "id": "festival-jesus-maria-2027-01-07",
@@ -716,6 +716,32 @@
       ]
     },
     {
+      "id": "dillom-mar-del-plata-2027-01-30",
+      "artista": "Dillom",
+      "generos": [
+        "urbano",
+        "hip-hop"
+      ],
+      "festival": false,
+      "inicio": "2027-01-30T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Bendu Arena",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Ticketek",
+          "url": "https://www.ticketek.com.ar/buscar/bendu"
+        }
+      ],
+      "fuente": "https://www.lacapitalmdp.com/ya-se-encuentran-a-la-venta-las-entradas-para-los-shows-del-verano-en-bendu/",
+      "notas": "Hora sin confirmar."
+    },
+    {
       "id": "festival-cosquin-2027-01-30",
       "artista": "Festival Nacional de Folklore de Cosquín 2027",
       "titulo": "Luna 8",
@@ -1044,6 +1070,54 @@
         }
       ],
       "fuente": "https://www.airedesantafe.com.ar/entradas-reik-argentina-2027-cuando-salen-la-venta-precios-y-como-comprar-sus-shows-n660503"
+    },
+    {
+      "id": "maluma-2027-02-19",
+      "artista": "Maluma",
+      "titulo": "Loco X Volver World Tour",
+      "generos": [
+        "urbano",
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-02-19T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "precioDesde": 80000,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/show/33824c27-8190-44ef-b1a0-d83e6a57a0f2"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/maluma-argentina-2027/",
+      "notas": "La preventa se agotó y siguió la venta general."
+    },
+    {
+      "id": "maluma-2027-02-20",
+      "artista": "Maluma",
+      "titulo": "Loco X Volver World Tour",
+      "generos": [
+        "urbano",
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-02-20T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "precioDesde": 80000,
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/show/33824c27-8190-44ef-b1a0-d83e6a57a0f2"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/maluma-argentina-2027/",
+      "notas": "La preventa se agotó y siguió la venta general."
     },
     {
       "id": "sin-bandera-cordoba-2027-02-25",
