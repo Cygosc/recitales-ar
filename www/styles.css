@@ -190,6 +190,10 @@ footer { margin-top: 24px; display: grid; gap: 10px; }
 .grilla button { border: 1px solid var(--borde); background: var(--tarjeta); border-radius: 999px; padding: 6px 11px; font-size: 13.5px; font-weight: 600; }
 .grilla button.activo { background: var(--chip); border-color: var(--violeta); font-weight: 800; }
 .det-fuente { font-size: 12.5px; color: var(--suave); margin: 14px 0 0; }
+.avisar-error {
+  width: 100%; margin-top: 12px; border: 1px dashed var(--borde); background: transparent; color: var(--suave); border-radius: 12px;
+  padding: 11px 8px; font-weight: 700; font-size: 14px;
+}
 
 .compartir-vista {
   white-space: pre-wrap; font-size: 13.5px; background: var(--chip); border-radius: 10px; padding: 10px 12px; max-height: 30vh; overflow-y: auto;
@@ -206,3 +210,7 @@ h3#compartir-titulo { margin: 0 0 10px; }
   background: #13233a; color: #fff; padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
   box-shadow: 0 4px 16px rgba(0, 0, 0, .3); max-width: calc(100% - 32px); text-align: center;
 }
+
+/* Accesos a las páginas de Xibo Soluciones (mejora común a todas las APK) */
+.xibo-accesos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.xibo-accesos a { text-decoration: none; text-align: center; border-radius: 12px; margin: 0; }

@@ -14,6 +14,8 @@ const ANUNCIOS = {
 };
 // Aportes voluntarios. Vacío = no se muestra el botón.
 const CAFECITO_URL = "https://cafecito.app/xibo3d";
+// Adónde llegan "Enviar comentario" y "Avisar un error" (queda pública). Vacío = no se muestran esos botones.
+const CONTACTO_MAIL = "xibo3d@gmail.com";
 const PLAY_URL = "https://play.google.com/store/apps/details?id=ar.cygosc.recitalesar";
 const PRIVACIDAD_URL = "https://cygosc.github.io/recitales-ar/privacidad.html";
 
@@ -348,7 +350,8 @@ function abrirDetalle(id) {
       <button type="button" data-accion="compartir" style="grid-column: 1 / -1">📤 Compartir este recital</button>
     </div>
     <p class="det-fuente">Fuente: <a href="${esc(r.fuente)}" target="_blank" rel="noopener">${esc(new URL(r.fuente).hostname.replace(/^www\./, ""))}</a>.
-      Los datos pueden cambiar: confirmá en el sitio oficial antes de comprar.</p>`;
+      Los datos pueden cambiar: confirmá en el sitio oficial antes de comprar.</p>
+    ${CONTACTO_MAIL ? `<button type="button" class="avisar-error" data-accion="error">⚠️ Avisar un error en este recital</button>` : ""}`;
   $("#detalle").hidden = false;
 }
 const cerrarDetalle = () => { $("#detalle").hidden = true; abierto = null; };
@@ -370,6 +373,7 @@ $("#det-contenido").addEventListener("click", (e) => {
   else if (accion === "mapa") abrirAfuera(mapsUrl(r));
   else if (accion === "calendario") abrirAfuera(calendarioUrl(r));
   else if (accion === "compartir") abrirCompartir(compartibleRecital(r));
+  else if (accion === "error") avisarError(r);
 });
 $("#det-cerrar").addEventListener("click", cerrarDetalle);
 $("#detalle").addEventListener("click", (e) => { if (e.target.id === "detalle") cerrarDetalle(); });
@@ -547,6 +551,40 @@ if (CAFECITO_URL) {
   const b = $("#cafecito");
   b.hidden = false;
   b.addEventListener("click", () => abrirAfuera(CAFECITO_URL));
+}
+
+// ===================== Comentarios de los usuarios =====================
+// Abren la app de correo con el mensaje armado: la app no envía nada sola, lo manda la persona si quiere.
+async function datosDelTelefono() {
+  let version = "web";
+  try { version = (await plugin("App")?.getInfo())?.version || version; } catch {}
+  // Ej.: "Mozilla/5.0 (Linux; Android 14; SM-A546E Build/UP1A; wv) …"
+  const [, android, resto = ""] = navigator.userAgent.match(/\(Linux; Android ([\d.]+)(?:; (.*?))?\) AppleWebKit/) || [];
+  const modelo = resto.replace(/; wv$/, "").replace(/ Build\/.*$/, "");
+  return [`Versión de la app: ${version}`, android && `Android: ${android}`, modelo && modelo !== "K" && `Celular: ${modelo}`].filter(Boolean).join("\n");
+}
+function mailUrl(asunto, cuerpo) {
+  return `mailto:${CONTACTO_MAIL}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo.replace(/\n/g, "\r\n"))}`;
+}
+async function escribirMail(asunto, texto) {
+  const url = mailUrl(asunto, `${texto}\n\n\n---\n${await datosDelTelefono()}`);
+  // Si no hay app de correo, Android no abre nada ni avisa: se muestra la dirección.
+  setTimeout(() => { if (!document.hidden && document.hasFocus()) toast(`¿No se abrió el correo? Escribinos a ${CONTACTO_MAIL}`); }, 2000);
+  location.href = url;
+}
+const textoError = (r) => [
+  `Recital: ${r.artista}`,
+  `Fecha: ${fmtDia.format(r.inicio)} de ${new Date(r.t + OFFSET).getUTCFullYear()}`,
+  `Lugar: ${[r.lugarNombre, r.ciudad].filter(Boolean).join(", ")}`,
+  `Código: ${r.id}`,
+  "",
+  "¿Qué está mal? (fecha, hora, lugar, link de entradas…)",
+].join("\n");
+const avisarError = (r) => escribirMail(`Recitales AR: error en ${r.artista}`, textoError(r));
+if (CONTACTO_MAIL) {
+  const b = $("#comentar");
+  b.hidden = false;
+  b.addEventListener("click", () => escribirMail("Comentario sobre Recitales AR", "¿Qué te gustó, qué falló o qué agregarías?"));
 }
 
 // ===================== Compartir =====================

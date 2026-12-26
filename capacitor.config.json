@@ -10,6 +10,6 @@
   },
   "android": {
     "adjustMarginsForEdgeToEdge": "force",
-    "appendUserAgent": "RecitalesAR/1.1 (+https://github.com/Cygosc/recitales-ar)"
+    "appendUserAgent": "RecitalesAR/1.2 (+https://github.com/Cygosc/recitales-ar)"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "recitales-ar",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "description": "Recitales y bandas que tocan en Argentina, con fechas, lugares y links a las entradas",
   "scripts": {
