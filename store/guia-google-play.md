@@ -267,9 +267,10 @@ Si algún día cambiás de sitio, el `app-ads.txt` tiene que estar en la raíz d
 
 ## Paso 7 — Prueba cerrada (obligatoria: 12 testers, 14 días) ⏳ en curso
 
-> ✅ Versión 1 (1.0) publicada en prueba cerrada el **2026-12-11**. Los 14 días se cuentan desde que hay 12 testers
-> con la app instalada: si llegan a 12 hoy, el Paso 8 se puede pedir desde el **2026-12-25**. Play Console muestra la
-> cuenta en **Panel → Solicitar acceso a producción**.
+> ✅ Versión 1 (1.0) publicada en prueba cerrada el **2026-12-11**.
+> ⚠️ **2026-12-26, 12:38: Google pidió pruebas adicionales.** Hay que mantener la prueba cerrada con 12 testers o más
+> durante **14 días más desde esa fecha**. Volver a pedir producción (Paso 8) desde el **2027-01-10**. El plan está
+> abajo, en "Segunda ronda".
 
 Las cuentas personales tienen que probar cada app nueva con **al menos 12 testers durante 14 días seguidos** antes de
 poder publicarla para todos.
@@ -291,6 +292,23 @@ poder publicarla para todos.
 💡 Los 12 testers tienen que **aceptar la invitación e instalarla**, y no salirse de la prueba durante los 14 días.
 Invitá a 15 o más. 💡 Publicá **al menos una actualización durante la prueba** con lo que reporten: es lo que más
 ayuda en el cuestionario del Paso 8.
+
+### Segunda ronda (2026-12-26 al 2027-01-09)
+
+Según la [ayuda de Google](https://support.google.com/googleplay/android-developer/answer/14151465?hl=es-419), los
+motivos habituales son **menos de 12 testers aceptados** o **poca participación**. El mensaje no dice cuál fue.
+
+- [ ] **No pausar ni borrar la pista** de prueba cerrada, ni sacar testers de la lista.
+- [ ] **Contar los testers:** el Panel tiene que mostrar 12 o más. Sumar gente hasta 15-20, por si alguno se baja.
+- [ ] Confirmar que la **1.1 (versionCode 2)** figure como disponible en la pista.
+- [ ] Mandar los mensajes de "Segunda ronda" de [mensaje-testers.md](mensaje-testers.md): días 0, 4, 8 y 12.
+- [ ] Pedirles que comenten **desde Play Store** (ficha de la app → comentarios privados al desarrollador). Se ven en
+      **Supervisa y mejora → Calificaciones y opiniones → Comentarios sobre pruebas**. Responder cada uno.
+- [ ] Anotar cada comentario real con fecha y qué se hizo.
+- [ ] Publicar **al menos una actualización** (1.2) con lo que pidan.
+- [ ] Desde el 2027-01-10: rehacer las respuestas 1.3, 1.4, 3.1 y 3.2 con lo de esta ronda y volver a solicitar.
+
+⚠️ No usar servicios que venden testers ni cuentas propias repetidas: Google busca uso real.
 
 ---
 

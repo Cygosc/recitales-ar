@@ -66,3 +66,42 @@ Probá seguir a tu banda ⭐, agendar un recital 🔔 y filtrar por tu provincia
 ```
 ¡Hola! Te recuerdo que sigas con *Recitales AR* instalada una semana más 🙏 Google cuenta 14 días seguidos para dejarme publicarla. ¿Encontraste algún recital que falte o algo raro? ¡Contame! 🎸
 ```
+
+---
+
+## Segunda ronda (Google pidió 14 días más, desde el 2026-12-26)
+
+### Día 0 — a los testers que ya están
+
+```
+¡Hola! 🎸 Google me pidió 14 días más de prueba para aprobar *Recitales AR*, y necesito que se use un poco más. ¿Me das una mano hasta el 10 de enero?
+
+1. *No la desinstales* ni te salgas de la prueba 🙏
+2. Actualizala en Play Store a la versión *1.1*.
+3. Abrila un ratito cada 2 o 3 días y probá algo distinto: buscá una banda, seguila ⭐, filtrá por tu provincia 📍, agendá un show 🔔.
+4. Dejame un comentario en Play Store: buscá Recitales AR y escribí en los *comentarios para el desarrollador*. Es privado, solo lo veo yo.
+
+Contame lo que sea, aunque parezca una pavada: qué no se entiende, qué le falta, qué recital no está. ¡Gracias!
+```
+
+### Día 0 — a gente nueva
+
+Usá la "Versión completa" de arriba con el link para unirse. Primero agregá su Gmail a la lista de testers.
+
+### Día 4
+
+```
+¡Hola! ¿Pudiste mirar *Recitales AR*? 🎸 Hoy probá esto: buscá 3 bandas que te gusten y fijate si están sus fechas y si el link te lleva bien a la entrada. ¿Falta algún show o hay algo mal? Contame por acá o en Play Store.
+```
+
+### Día 8
+
+```
+¡Hola! Ya pasamos la mitad 💪 Hoy probá los avisos de *Recitales AR*: tocá "Activar avisos" y agendá un recital cercano 🔔. ¿Te resultó fácil? ¿Te llegó el aviso? Decime también qué celular tenés.
+```
+
+### Día 12
+
+```
+¡Últimos días! 🙌 Dos preguntas sobre *Recitales AR*: ¿qué es lo que más te sirve y qué le cambiarías? Y porfa no la desinstales hasta que te avise. ¡Gracias por el aguante! 🎸
+```

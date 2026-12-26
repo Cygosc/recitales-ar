@@ -3,6 +3,9 @@
 Play Console lo pide en **Panel → Solicitar acceso a producción**, cuando se cumplen 14 días con 12 testers. Tiene 3
 secciones y 9 preguntas. Las respuestas no se muestran en Play Store. Preparado el 2026-12-26, listo para copiar.
 
+> ⚠️ **2026-12-26:** Google pidió 14 días más de prueba. Volver a enviarlo desde el **2027-01-10**. No reenviar las
+> mismas respuestas: completar 1.3, 1.4, 3.1 y 3.2 con los comentarios reales y los cambios de la segunda ronda.
+
 ## ⚠️ Confirmá esto antes de enviar
 
 Las respuestas se basan en lo registrado en el proyecto. Estos puntos solo los sabés vos: si alguno no es cierto,
