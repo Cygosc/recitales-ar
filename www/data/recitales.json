@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-28",
   "recitales": [
     {
       "id": "festival-jesus-maria-2027-01-07",
@@ -1203,6 +1203,29 @@
       "notas": "Cierre de su gira internacional. Hora sin confirmar."
     },
     {
+      "id": "trueno-rosario-2027-02-27",
+      "artista": "Trueno",
+      "titulo": "Las Noches del Lunario",
+      "generos": [
+        "hip-hop",
+        "urbano"
+      ],
+      "festival": false,
+      "inicio": "2027-02-27T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "lugar": "la-segunda-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "EntradaPlay",
+          "url": "https://entradaplay.com/"
+        }
+      ],
+      "fuente": "https://www.lacapital.com.ar/zoom/trueno-regresa-rosario-donde-y-como-conseguir-las-entradas-n10299015.html",
+      "notas": "Entradas por EntradaPlay según La Capital. Hora sin confirmar."
+    },
+    {
       "id": "lali-miranda-2027-03-01",
       "artista": "Lali y Miranda!",
       "titulo": "BOM",
@@ -1672,6 +1695,28 @@
       "fuente": "https://indiehoy.com/agenda/antonio-orozco-en-rosario/"
     },
     {
+      "id": "alejandro-sanz-2027-03-16",
+      "artista": "Alejandro Sanz",
+      "titulo": "¿Y Ahora Qué +?",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-16T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/show/309bfdd1-dd7d-4654-bbd0-5f7e6f509cd9"
+        }
+      ],
+      "fuente": "https://www.ciudad.com.ar/espectaculos/2026/12/22/alejandro-sanz-suma-una-cuarta-fecha-en-el-movistar-arena/",
+      "notas": "Cuarta función en Movistar Arena; venta desde el 22/12 a las 16. Hora sin confirmar."
+    },
+    {
       "id": "ha-ash-2027-03-17",
       "artista": "Ha*Ash",
       "titulo": "No Me Hablen de Amor",
@@ -1691,6 +1736,27 @@
       ],
       "fuente": "https://elintransigente.com/2026/09/ha-ash-gira-argentina-2027/",
       "notas": "Fecha según El Intransigente; confirmar. También Córdoba 11/3 y Rosario 12/3."
+    },
+    {
+      "id": "pedro-capo-2027-03-17",
+      "artista": "Pedro Capó",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-17T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "lugar": "gran-rex",
+      "estado": "venta",
+      "precioDesde": 80000,
+      "entradas": [
+        {
+          "vendedor": "Tu Entrada",
+          "url": "https://tuentrada.com/pedro-capo-tgr"
+        }
+      ],
+      "fuente": "https://indiehoy.com/agenda/pedro-capo-en-argentina-2/"
     },
     {
       "id": "alejandro-sanz-rosario-2027-03-18",
@@ -1850,6 +1916,27 @@
       "notas": "Invitado: Beck. Hora sin confirmar. Algunas notas mencionan una fecha más (29/3) y otras dicen que hay agotadas: verificar en All Access."
     },
     {
+      "id": "ricardo-montaner-2027-03-24",
+      "artista": "Ricardo Montaner",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-24T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "agotado",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/show/8b315418-c444-47e9-b7dc-235b3a36e9f6"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/ricardo-montaner-confirmo-una-segunda-fecha-en-el-movistar-arena-cuando-se-presentara-y-como-conseguir-entradas/",
+      "notas": "Se agotó y sumó segunda función el 27/3. Hora sin confirmar (una agenda indica 21 h)."
+    },
+    {
       "id": "u2-2027-03-25",
       "artista": "U2",
       "titulo": "The Greatest Show on Earth",
@@ -1892,6 +1979,27 @@
       ],
       "fuente": "https://indiehoy.com/agenda/u2-argentina-2027/",
       "notas": "Invitado: Beck. Hora sin confirmar. Algunas notas mencionan una fecha más (29/3) y otras dicen que hay agotadas: verificar en All Access."
+    },
+    {
+      "id": "ricardo-montaner-2027-03-27",
+      "artista": "Ricardo Montaner",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-27T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/show/8b315418-c444-47e9-b7dc-235b3a36e9f6"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/ricardo-montaner-confirmo-una-segunda-fecha-en-el-movistar-arena-cuando-se-presentara-y-como-conseguir-entradas/",
+      "notas": "Segunda función por entradas agotadas del 24/3. Hora sin confirmar."
     },
     {
       "id": "camila-cordoba-2027-03-31",
@@ -2027,6 +2135,28 @@
       ],
       "fuente": "https://www.mdzol.com/mdz-show/2026/12/2/trueno-agoto-su-primer-movistar-arena-y-anuncio-una-nueva-fecha-cuando-y-como-comprar-entradas-1999514.html",
       "notas": "Segunda fecha tras agotar la primera (11/4). Hora sin confirmar."
+    },
+    {
+      "id": "cazzu-2027-04-08",
+      "artista": "Cazzu",
+      "titulo": "Adiós Latinaje Tour 2027",
+      "generos": [
+        "urbano"
+      ],
+      "festival": false,
+      "inicio": "2027-04-08T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/"
+        }
+      ],
+      "fuente": "https://www.contextotucuman.com/nota/431378/cazzu-anuncio-su-regreso-al-movistar-arena-cuando-toca-y-como-comprar-las-entradas.html",
+      "notas": "Preventa 17/12 y venta general 18/12 solo por la web del Movistar Arena. Hora sin confirmar."
     },
     {
       "id": "trueno-2027-04-11",
