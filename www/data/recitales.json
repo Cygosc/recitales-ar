@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "recitales": [
     {
       "id": "festival-jesus-maria-2027-01-07",
@@ -430,6 +430,27 @@
       ],
       "fuente": "https://ahoramardelplata.com.ar/espectaculos/el-verano-2027-ya-tiene-sus-grandes-recitales-bendu-arena-confirmo-una-grilla-imperdible",
       "notas": "Ciclo de verano de Bendu Arena."
+    },
+    {
+      "id": "caras-extranas-mar-del-plata-2027-01-23",
+      "artista": "Caras Extrañas",
+      "generos": [
+        "rock"
+      ],
+      "festival": false,
+      "inicio": "2027-01-23T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "ubicacion": {
+        "nombre": "GAP",
+        "direccion": "Av. Constitución 5780",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "proximamente",
+      "entradas": [],
+      "fuente": "https://www.lacapitalmdp.com/caras-extranas-inicia-su-gira-2027-en-la-temporada-marplatense/",
+      "notas": "Abre su gira 2027 en la temporada marplatense. No se encontró venta ni vendedor."
     },
     {
       "id": "festival-cosquin-2027-01-23",
@@ -1454,6 +1475,33 @@
       "notas": "Segunda función tras agotar el 9/3 (también a24.com). Hora sin confirmar; una agenda lo marca agotado."
     },
     {
+      "id": "duki-ushuaia-2027-03-10",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-03-10T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Gimnasio Cochocho Vargas",
+        "ciudad": "Ushuaia",
+        "provincia": "Tierra del Fuego"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
       "id": "ha-ash-cordoba-2027-03-11",
       "artista": "Ha*Ash",
       "titulo": "No Me Hablen de Amor",
@@ -1531,6 +1579,33 @@
       ],
       "fuente": "https://11noticias.com/rosario/ha-ash-vuelve-a-rosario-despues-de-nueve-anos-donde-comprar-entradas_52311",
       "notas": "Vuelve a Rosario tras nueve años; también en Mitre 737 y la boletería del Metropolitano (según Rosario3)."
+    },
+    {
+      "id": "duki-rio-gallegos-2027-03-12",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-03-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Atlético Boxing Club",
+        "ciudad": "Río Gallegos",
+        "provincia": "Santa Cruz"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "lollapalooza-2027-03-13",
@@ -1695,6 +1770,33 @@
       "fuente": "https://indiehoy.com/agenda/antonio-orozco-en-rosario/"
     },
     {
+      "id": "duki-comodoro-rivadavia-2027-03-14",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-03-14T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Predio Ferial",
+        "ciudad": "Comodoro Rivadavia",
+        "provincia": "Chubut"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
       "id": "alejandro-sanz-2027-03-16",
       "artista": "Alejandro Sanz",
       "titulo": "¿Y Ahora Qué +?",
@@ -1757,6 +1859,33 @@
         }
       ],
       "fuente": "https://indiehoy.com/agenda/pedro-capo-en-argentina-2/"
+    },
+    {
+      "id": "duki-bariloche-2027-03-17",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-03-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Gimnasio Pedro Estremador",
+        "ciudad": "San Carlos de Bariloche",
+        "provincia": "Río Negro"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "alejandro-sanz-rosario-2027-03-18",
@@ -1870,6 +1999,33 @@
       ],
       "fuente": "https://eldoce.tv/show/2026/12/02/lali-y-miranda-agotaron-el-show-de-bom-en-cordoba-y-anunciaron-nueva-fecha-cuando-y-como-comprar-entradas/",
       "notas": "Agotó en unas 4 horas. Hora sin confirmar (20 o 22 h según la fuente)."
+    },
+    {
+      "id": "duki-santa-rosa-2027-03-21",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-03-21T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Club Estudiantes",
+        "ciudad": "Santa Rosa",
+        "provincia": "La Pampa"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "lali-miranda-cordoba-2027-03-21",
@@ -2002,6 +2158,28 @@
       "notas": "Segunda función por entradas agotadas del 24/3. Hora sin confirmar."
     },
     {
+      "id": "u2-2027-03-29",
+      "artista": "U2",
+      "titulo": "The Greatest Show on Earth",
+      "generos": [
+        "rock"
+      ],
+      "festival": false,
+      "inicio": "2027-03-29T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "river",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "All Access",
+          "url": "https://www.allaccess.com.ar/event/u2"
+        }
+      ],
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/argentina-tendra-la-ultima-palabra-u2-suma-una-cuarta-fecha-en-river-y-despedira-su-gira-en-buenos-aires/",
+      "notas": "Cuarta fecha en River, cierre de la gira. Hora sin confirmar."
+    },
+    {
       "id": "camila-cordoba-2027-03-31",
       "artista": "Camila",
       "generos": [
@@ -2020,6 +2198,33 @@
       ],
       "fuente": "https://www.laganzua.net/conciertos/cordoba",
       "notas": ""
+    },
+    {
+      "id": "duki-palpala-2027-04-01",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-04-01T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Estadio Olímpico de Palpalá",
+        "ciudad": "Palpalá",
+        "provincia": "Jujuy"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "louis-tomlinson-2027-04-02",
@@ -2137,6 +2342,33 @@
       "notas": "Segunda fecha tras agotar la primera (11/4). Hora sin confirmar."
     },
     {
+      "id": "duki-santiago-del-estero-2027-04-07",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-04-07T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Nodo Tecnológico",
+        "ciudad": "Santiago del Estero",
+        "provincia": "Santiago del Estero"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
       "id": "cazzu-2027-04-08",
       "artista": "Cazzu",
       "titulo": "Adiós Latinaje Tour 2027",
@@ -2157,6 +2389,60 @@
       ],
       "fuente": "https://www.contextotucuman.com/nota/431378/cazzu-anuncio-su-regreso-al-movistar-arena-cuando-toca-y-como-comprar-las-entradas.html",
       "notas": "Preventa 17/12 y venta general 18/12 solo por la web del Movistar Arena. Hora sin confirmar."
+    },
+    {
+      "id": "duki-catamarca-2027-04-09",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-04-09T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Predio Ferial del Poncho",
+        "ciudad": "San Fernando del Valle de Catamarca",
+        "provincia": "Catamarca"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "duki-la-rioja-2027-04-10",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-04-10T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Superdomo",
+        "ciudad": "La Rioja",
+        "provincia": "La Rioja"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "trueno-2027-04-11",
@@ -2257,6 +2543,33 @@
       "notas": "Sede y hora sin confirmar; grilla por día según Mercado."
     },
     {
+      "id": "duki-mar-del-plata-2027-04-17",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-04-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Arena de Mar del Plata",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
       "id": "quilmes-rock-2027-04-18",
       "artista": "Quilmes Rock 2027",
       "titulo": "Día 3",
@@ -2315,6 +2628,163 @@
       "fuente": "https://indiehoy.com/agenda/till-lindemann-argentina-2027/"
     },
     {
+      "id": "duki-concordia-2027-04-29",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-04-29T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Club Estudiantes",
+        "ciudad": "Concordia",
+        "provincia": "Entre Ríos"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "duki-corrientes-2027-05-01",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-01T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro Cocomarola",
+        "ciudad": "Corrientes",
+        "provincia": "Corrientes"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "andres-calamaro-2027-05-01",
+      "artista": "Andrés Calamaro",
+      "titulo": "Bien Servido",
+      "generos": [
+        "rock"
+      ],
+      "festival": false,
+      "inicio": "2027-05-01T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "lugar": "movistar-arena",
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Movistar Arena (oficial)",
+          "url": "https://www.movistararena.com.ar/shows"
+        }
+      ],
+      "fuente": "https://www.lanacion.com.ar/que-sale/andres-calamaro-movistar-arena-2027-fecha-entradas-preventa-nid21122026/",
+      "notas": "Venta general desde el 23/12 por el sitio del Movistar Arena. Hora sin confirmar."
+    },
+    {
+      "id": "duki-posadas-2027-05-02",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-02T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Polideportivo Santa María",
+        "ciudad": "Posadas",
+        "provincia": "Misiones"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "duki-resistencia-2027-05-06",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Gala Hotel & Convenciones",
+        "ciudad": "Resistencia",
+        "provincia": "Chaco"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "duki-formosa-2027-05-08",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-08T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Anfiteatro de la Juventud",
+        "ciudad": "Formosa",
+        "provincia": "Formosa"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
       "id": "simple-plan-all-time-low-2027-05-11",
       "artista": "Simple Plan y All Time Low",
       "generos": [
@@ -2335,6 +2805,33 @@
       ],
       "fuente": "https://www.mdzol.com/mdz-show/2026/10/27/simple-plan-y-all-time-low-llegan-a-la-argentina-una-cumbre-del-pop-punk-en-obras-1991046.html",
       "notas": "Venta solo por CoolCo. Hora sin confirmar (según la fuente 19 o 21 h)."
+    },
+    {
+      "id": "duki-san-luis-2027-05-13",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Ciudadela",
+        "ciudad": "San Luis",
+        "provincia": "San Luis"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "duki-mendoza-2027-05-15",
@@ -2362,6 +2859,60 @@
       "notas": "Gira por todas las provincias; entradas por el sitio oficial de Duki. Hora sin confirmar."
     },
     {
+      "id": "duki-san-juan-2027-05-16",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-16T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Estadio Aldo Cantoni",
+        "ciudad": "San Juan",
+        "provincia": "San Juan"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
+      "id": "duki-cordoba-2027-05-20",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-20T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Plaza de la Música",
+        "ciudad": "Córdoba",
+        "provincia": "Córdoba"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
+    },
+    {
       "id": "el-cuarteto-de-nos-2027-05-22",
       "artista": "El Cuarteto de Nos",
       "titulo": "Tour Puertas",
@@ -2381,6 +2932,33 @@
       ],
       "fuente": "https://www.elancasti.com.ar/cultura/el-cuarteto-nos-llegara-catamarca-2027-el-tramo-final-del-tour-puertas-n628046",
       "notas": "Tramo final del Tour Puertas. Hora sin confirmar."
+    },
+    {
+      "id": "duki-santa-fe-2027-05-22",
+      "artista": "Duki",
+      "titulo": "Otra Noche en Argentina",
+      "generos": [
+        "urbano",
+        "trap"
+      ],
+      "festival": false,
+      "inicio": "2027-05-22T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Estación Belgrano",
+        "ciudad": "Santa Fe",
+        "provincia": "Santa Fe"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Duki (sitio oficial)",
+          "url": "https://www.duki.com.ar"
+        }
+      ],
+      "fuente": "https://perfil.com/entretenimiento/duki-anuncio-una-gira-por-todas-las-provincias-de-argentina-cuando-comienza-y-como-obtener-entradas-a50-jsm-a8udz6h41NWx",
+      "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
       "id": "el-cuarteto-de-nos-mar-del-plata-2027-05-28",
