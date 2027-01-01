@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "recitales": [
     {
       "id": "festival-jesus-maria-2027-01-07",
@@ -2028,6 +2028,32 @@
       "notas": "Gira por las 23 provincias; venta general desde el 11/12 en el sitio oficial de Duki. Hora sin confirmar."
     },
     {
+      "id": "ricardo-montaner-mendoza-2027-03-21",
+      "artista": "Ricardo Montaner",
+      "titulo": "El último regreso",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-21T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Aconcagua Arena",
+        "ciudad": "Mendoza",
+        "provincia": "Mendoza"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "Fever",
+          "url": "https://feverup.com"
+        }
+      ],
+      "fuente": "https://www.analisisdigital.com.ar/show-y-redes/2026/10/13/ricardo-montaner-vuelve-argentina-con-su-gira-el-ultimo-regreso",
+      "notas": "Entradas por Fever. Hora sin confirmar."
+    },
+    {
       "id": "lali-miranda-cordoba-2027-03-21",
       "artista": "Lali y Miranda!",
       "titulo": "BOM",
@@ -2113,6 +2139,32 @@
       ],
       "fuente": "https://indiehoy.com/agenda/u2-argentina-2027/",
       "notas": "Invitado: Beck. Hora sin confirmar. Algunas notas mencionan una fecha más (29/3) y otras dicen que hay agotadas: verificar en All Access."
+    },
+    {
+      "id": "ricardo-montaner-mar-del-plata-2027-03-26",
+      "artista": "Ricardo Montaner",
+      "titulo": "El último regreso",
+      "generos": [
+        "pop"
+      ],
+      "festival": false,
+      "inicio": "2027-03-26T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "ubicacion": {
+        "nombre": "Polideportivo Islas Malvinas",
+        "ciudad": "Mar del Plata",
+        "provincia": "Buenos Aires"
+      },
+      "estado": "venta",
+      "entradas": [
+        {
+          "vendedor": "EntradaUno",
+          "url": "https://www.entradauno.com"
+        }
+      ],
+      "fuente": "https://www.analisisdigital.com.ar/show-y-redes/2026/10/13/ricardo-montaner-vuelve-argentina-con-su-gira-el-ultimo-regreso",
+      "notas": "Entradas por EntradaUno. Hora sin confirmar."
     },
     {
       "id": "u2-2027-03-27",

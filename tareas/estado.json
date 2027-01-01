@@ -1,1 +1,8 @@
-{"fecha":"2026-12-30","resultado":"ok","recitales":121,"nuevos":22,"resumen":"Se agregaron 19 fechas de la gira de Duki por las 23 provincias (Perfil), la 4ª fecha de U2 en River (29/3), Andrés Calamaro en el Movistar Arena (1/5) y Caras Extrañas en Mar del Plata (23/1, sin venta confirmada). No se detectaron cancelaciones ni reprogramaciones; no hubo recitales vencidos para borrar.","detalle":""}
+{
+  "fecha": "2027-01-01",
+  "resultado": "ok",
+  "recitales": 123,
+  "nuevos": 2,
+  "resumen": "Se agregaron 2 fechas de Ricardo Montaner (Mendoza 21/3 y Mar del Plata 26/3, gira El último regreso). Se confirmaron sin cambios Lali/Miranda, Alejandro Sanz, Tan Biónica, Cosquín Rock, Lollapalooza y la agenda de Bendu Arena. Sin cancelaciones ni vencidos.",
+  "detalle": ""
+}
